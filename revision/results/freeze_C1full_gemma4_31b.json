@@ -1,0 +1,9 @@
+{
+  "job": "C1full",
+  "model": "gemma4:31b",
+  "calibration_thresholds": [
+    0.98,
+    0.98
+  ],
+  "calibration_hash": "b9d73903151c82e2b483d2c05c7d70950d638fc20fbc06a12341db825cab7e02"
+}

@@ -1,0 +1,12 @@
+{
+  "job": "C2",
+  "model": "IDEA-Research/grounding-dino-tiny",
+  "mean_seconds": 13.953292745899308,
+  "n": 10,
+  "valid": 10,
+  "statuses": {
+    "valid": 10
+  },
+  "digest": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+  "runtime": "torch 2.6.0 / transformers 4.45.2"
+}

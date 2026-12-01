@@ -1,0 +1,1 @@
+{"image_name": "0013947", "key": "0013947", "config_hash": "85123f2365c73f405deaee7446340ebf374d787e13336a99eb5dc84e15837d12", "status": "call_failure", "terminal": false, "error": "501 Server Error: Not Implemented for url: http://127.0.0.1:11434/api/chat", "seconds": 5.320379166998464}

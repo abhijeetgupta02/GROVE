@@ -1,0 +1,5 @@
+{
+  "threshold": 0.02,
+  "calibration_images": 500,
+  "calibration_hash": "43ad8c86c4db00b25e2c9dbc21b73d29c8baa665fc059100d28fccc35eb9406c"
+}

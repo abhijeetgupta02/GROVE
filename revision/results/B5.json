@@ -1,0 +1,3965 @@
+{
+  "label": "post hoc (revision, Mac)",
+  "counts": {
+    "correct": 240,
+    "loose": 13,
+    "overlaps another annotated box": 51,
+    "low overlap, object unverified": 66,
+    "no box": 0
+  },
+  "failed_top_box_rate": [
+    0.35135135135135137,
+    0.30259012634571136,
+    0.40050410377573403
+  ],
+  "pointing_rate": [
+    0.6972972972972973,
+    0.6493487671748541,
+    0.7448474152099208
+  ],
+  "phrase_conditional_f1": {
+    "worker on elevated edge": [
+      0.20588235294117646,
+      0.08569908814589666,
+      0.32727272727272727
+    ],
+    "worker without safety vest": [
+      0.4613368283093054,
+      0.417111953118506,
+      0.5046512449519792
+    ],
+    "worker without hard hat": [
+      0.40875912408759124,
+      0.34055398195112313,
+      0.4773662551440329
+    ],
+    "open trench or floor opening": [
+      0.02127659574468085,
+      0.0,
+      0.07228915662650602
+    ],
+    "worker using power tool": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "phrase_box_counts": {
+    "worker on elevated edge": {
+      "matched": 7,
+      "predicted": 35,
+      "reference": 33
+    },
+    "worker without safety vest": {
+      "matched": 176,
+      "predicted": 365,
+      "reference": 398
+    },
+    "worker without hard hat": {
+      "matched": 56,
+      "predicted": 84,
+      "reference": 190
+    },
+    "open trench or floor opening": {
+      "matched": 1,
+      "predicted": 61,
+      "reference": 33
+    },
+    "worker using power tool": {
+      "matched": 0,
+      "predicted": 1,
+      "reference": 0
+    }
+  },
+  "records": [
+    {
+      "image": "0004862",
+      "category": "Fall_Hazard",
+      "phrase": "worker on elevated edge",
+      "best_iou": 0.8778093622216517,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0004879",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7775103060290091,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0004909",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7956924919251165,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0004987",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.8599191832681119,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005014",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9185646791811344,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005024",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8944530734774092,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005087",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.6107616660023346,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005099",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8477878598350275,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005102",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.7734870514901223,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005111",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9088511777001083,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005112",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8840050626810094,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005124",
+      "category": "Fall_Hazard",
+      "phrase": "worker on elevated edge",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005153",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.711418461829175,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005160",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8644665362910242,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005224",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.927675588024095,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005251",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7786390424421894,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005263",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005269",
+      "category": "Fall_Hazard",
+      "phrase": "worker on elevated edge",
+      "best_iou": 0.07864572560705241,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005284",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8194176353733755,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005430",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005450",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.6760962701223938,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005517",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7993640554249513,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005538",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0005591",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0005671",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.05955353502050181,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005679",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9273335899679807,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005704",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.11536701674898098,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0005716",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9732603513584113,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005753",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.35212485894826445,
+      "classification": "loose",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005766",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005767",
+      "category": "Fall_Hazard",
+      "phrase": "worker on elevated edge",
+      "best_iou": 0.20052220337166068,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005817",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9213531634918588,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005875",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.21326678974688235,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005890",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9483516143800562,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005894",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9553199224960138,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005896",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005925",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9280037331533625,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005938",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9436009817244524,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005955",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "excavator",
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0005970",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9302652350845043,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0005992",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.10497862631169692,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "other rule"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006000",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8111094405031126,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006025",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8002382677114749,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006026",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.830181573904777,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006036",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.08977712330136114,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006090",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006149",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0006164",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7186347148703586,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006230",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.619575833647086,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006235",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.07673442989036723,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006290",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9301464880708821,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006295",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9456416518281102,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006309",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0006353",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7753108114012324,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006368",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8993179128326398,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006392",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9315054913946776,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006404",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.01731129246597868,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006446",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006455",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0006470",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006478",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "excavator",
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0006483",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8737929564439203,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006495",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9559357680990439,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006502",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7603632048511174,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006518",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.1676587974019864,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "excavator",
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006549",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.952750799523164,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006567",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0006575",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8701155289708447,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006593",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9335472169075373,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006599",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.8749506706706707,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006608",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006617",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8564357736378104,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006629",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9036055887969093,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006638",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8097042117970407,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006646",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9040017272484642,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006679",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9081703415166923,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006680",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.02710241028723111,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006696",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.053775622368004254,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006710",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.5668164325147732,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "rebar"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006711",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7022683817377303,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006719",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8937678626733038,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006740",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006767",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006795",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0006847",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8229266134875797,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0006848",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007052",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8680998085974251,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007066",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9006323915007878,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007073",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8216907407407391,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007118",
+      "category": "Fall_Hazard",
+      "phrase": "worker on elevated edge",
+      "best_iou": 0.4773974928158039,
+      "classification": "loose",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007126",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.4813937598731365,
+      "classification": "loose",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007192",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7113559575487138,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007196",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.1633450732641921,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "other rule"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0007196",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "other rule"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0007202",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.6340478566307788,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007211",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7845757163561407,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007228",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.18558037444403624,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007268",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007281",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.8571763970318924,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007283",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8864252478252074,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007302",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8903846015754792,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007304",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8754947410867219,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007311",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9667717250213219,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007315",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007333",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8664131484482833,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007403",
+      "category": "Fall_Hazard",
+      "phrase": "worker on elevated edge",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007408",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.4596555707915572,
+      "classification": "loose",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007409",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8628114852845078,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007475",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9601184024027184,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007485",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9198053923589641,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007504",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8926109661001178,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007508",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.022099978307218625,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007546",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.8184259904438607,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007558",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8038976952167157,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007563",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9387987469293277,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007595",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9103510604022813,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007613",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.8949350128660482,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator",
+        "other rule"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007648",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007674",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.20927083725942397,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007719",
+      "category": "Fall_Hazard",
+      "phrase": "worker on elevated edge",
+      "best_iou": 0.7794548093297102,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007727",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0007734",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.2552780118596596,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007801",
+      "category": "Fall_Hazard",
+      "phrase": "worker on elevated edge",
+      "best_iou": 0.7993456906696379,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007911",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9525176126803386,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007918",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7823947809035012,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007925",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7451785792955997,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007937",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "excavator",
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0007948",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7508770659644898,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0007991",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008043",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9685613271228493,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008051",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008116",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8625131283068781,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008122",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8826028067953632,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator",
+        "other rule"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008126",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8886618047634766,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008130",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8901518544430068,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008195",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9632384940378782,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008299",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.879785565498241,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008309",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008329",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008450",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9682591086213564,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008501",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008516",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "excavator",
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0008519",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008546",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9577473718070157,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "rebar"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008565",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0008566",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008624",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.860975492534148,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008647",
+      "category": "Fall_Hazard",
+      "phrase": "worker on elevated edge",
+      "best_iou": 0.003111158025160209,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008662",
+      "category": "Fall_Hazard",
+      "phrase": "worker on elevated edge",
+      "best_iou": 0.18895510912698338,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008665",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.6919116392685314,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008686",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0008735",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.0923241401553274,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008789",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.875457979414164,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008822",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.5338940277777776,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008848",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0008866",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8774894762857138,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008873",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.801402142218371,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008952",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8802490077215991,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008964",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8760804411200227,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008965",
+      "category": "Fall_Hazard",
+      "phrase": "worker on elevated edge",
+      "best_iou": 0.8465873602578495,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0008983",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0008993",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0009029",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.43589761904632796,
+      "classification": "loose",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009034",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8758023606023594,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "rebar"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009063",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.1886138458038188,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009121",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009164",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.21748224601824848,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "excavator",
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009176",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8550681421480215,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009245",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8499549218750008,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009285",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "excavator",
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0009303",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9117891303666723,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009330",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9198157569764231,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009341",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8690274880592567,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009344",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.6985595870583715,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009365",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8101392874350126,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009391",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8127502354814113,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009421",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009427",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0009441",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009472",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9489292551635898,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009487",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.933100564438121,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009502",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009556",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9375469910822157,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009603",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9098914007575959,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009611",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9222033055278934,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009613",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9498658363377608,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009615",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7081463118422942,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009621",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9252020804014318,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009662",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.8934301627125287,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009722",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8905880580477625,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009787",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.6739394776500429,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009814",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7747710075651792,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009837",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009862",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8326608086859877,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009889",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8899432413535299,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009926",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9269867344490362,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009971",
+      "category": "Fall_Hazard",
+      "phrase": "worker on elevated edge",
+      "best_iou": 0.9186101025132271,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009974",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7959239377672624,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0009992",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9351904516689304,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010088",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0010153",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010203",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.6070599092160456,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010205",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8820660958548567,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010209",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0010210",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.672439934413135,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010242",
+      "category": "Fall_Hazard",
+      "phrase": "worker on elevated edge",
+      "best_iou": 0.9377557304006878,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010295",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8925694525372972,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010306",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8868530568511505,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010318",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9401235243055557,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010369",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.885999873006685,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010404",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0010407",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8498535541696892,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010416",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010481",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9877377914548607,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010483",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.962515844169812,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010513",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8437157074204416,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010516",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010538",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "excavator",
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0010557",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.47546285207930844,
+      "classification": "loose",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010568",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8012142463570014,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010576",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0010588",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010688",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0010696",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9856401440608054,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010726",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8995386565640437,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010744",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "rebar"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0010838",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9444186596169206,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010849",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8468502675700367,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010862",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7744605581716184,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010877",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7835103172456526,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010882",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9531391666666664,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010897",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7928611423769679,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010949",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8577634705036052,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010967",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.922226396608647,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0010990",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8248403875484409,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011007",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011026",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.8298688597087337,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "other rule"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011040",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8746631078118784,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011058",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0011084",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.01122299209321681,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "other rule"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011175",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011184",
+      "category": "Fall_Hazard",
+      "phrase": "worker on elevated edge",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011184",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011219",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8380543211813832,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011252",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8337410084947113,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011253",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7749360269360266,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011257",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9152738102449168,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011260",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.877700028381651,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011286",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.4512579423868322,
+      "classification": "loose",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011311",
+      "category": "Fall_Hazard",
+      "phrase": "worker on elevated edge",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011330",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9239772825904204,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011361",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.1011533405722801,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011419",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9013608436174119,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011440",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0011448",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.10472757006649326,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011461",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8119763382216295,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011472",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9656228996796241,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011510",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011523",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8173381918370806,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011569",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8943672859091004,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011573",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8178025812178344,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011583",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9275771617751173,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011617",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8138742396071141,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011659",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8020115728644523,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011680",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.15664244519901294,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator",
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011746",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7549102859132334,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011748",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7994914839351558,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0011807",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.3051551744491526,
+      "classification": "loose",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011854",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.802699175303574,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011891",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9658009358607756,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011939",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8872761716726635,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011966",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0011988",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8955744552543223,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012026",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.4126627577060469,
+      "classification": "loose",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012036",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.15301547729025375,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012074",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.03369476382481381,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012079",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9012646854544909,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012097",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012103",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8903925304942948,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012122",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8759075595201979,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012130",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7899685142090648,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012133",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9054091071421565,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012170",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.70303156658288,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012217",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012243",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7841667738427903,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012264",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9344411499934623,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012295",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8280112087519187,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012332",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012363",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8697525240234907,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012371",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "rebar"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0012392",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8577706281533646,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012394",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8795288471649276,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012407",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7859440952970197,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012432",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.30959934085606916,
+      "classification": "loose",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012438",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012441",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9394570963269611,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012446",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.957110652089133,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012463",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9054919888755436,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012465",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.704978498430608,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012483",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9148844320396954,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012490",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.8910269337646859,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012494",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9395945546302181,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012501",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7586334878768278,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012521",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.11858543062430918,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012527",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012548",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012605",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.11944299749642845,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012619",
+      "category": "Fall_Hazard",
+      "phrase": "worker on elevated edge",
+      "best_iou": 0.6646922536541482,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012652",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7784482283275137,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012675",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9159808846664858,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012683",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.3126464715161578,
+      "classification": "loose",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012745",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9334741105382043,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012752",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.8647439954602674,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012783",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9238220312311796,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012786",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012799",
+      "category": "Fall_Hazard",
+      "phrase": "worker on elevated edge",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "other rule"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0012799",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9239168979637561,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012803",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9033587574278107,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012807",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8648334636444515,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012818",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9279786439304358,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012832",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8526315856498068,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012943",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9110819649402006,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012947",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012961",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7947146669431117,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0012974",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013022",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9555349589646466,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013045",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.8416526659030279,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013046",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8069199677324081,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013066",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8510288877003873,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013083",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7039320470930523,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013090",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.6711788816853955,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013130",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8700618737526531,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013143",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013157",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7914146525459073,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "other rule"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013246",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.7982123852627379,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013257",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.8522439236513277,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013275",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8174889066519739,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013280",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9196902743673835,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013318",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9261018774177173,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013375",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.42074208118501005,
+      "classification": "loose",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013510",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0013537",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.886383141621837,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013568",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.8874145121257191,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "excavator"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013589",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.4638481796904948,
+      "classification": "loose",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013590",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9364298223277715,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013621",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9229098674548611,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013630",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.9124592489340527,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013640",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8032710842822262,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013643",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.8210725431089055,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "other rule"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013657",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8384760607946873,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013675",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.07041459122614846,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013685",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8670609009540586,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013714",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0013733",
+      "category": "Fall_Hazard",
+      "phrase": "open trench or floor opening",
+      "best_iou": 0.029361709320609233,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013737",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8184095382356711,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013746",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9374714004682386,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013778",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.899676886261261,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013849",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.6604854200901348,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013865",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013880",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7473267073076947,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013895",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8282562471730933,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013896",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "low overlap, object unverified",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013938",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9353567183462531,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013972",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9802060771621864,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013975",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.8965714681279527,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0013988",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.0,
+      "classification": "overlaps another annotated box",
+      "pointing_hit": false,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": true
+    },
+    {
+      "image": "0013995",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7483757887452176,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [
+        "worker_with_white_hard_hat"
+      ],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0014029",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9462650782736461,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0014069",
+      "category": "PPE_Violation",
+      "phrase": "worker without safety vest",
+      "best_iou": 0.7945033841897212,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    },
+    {
+      "image": "0014071",
+      "category": "PPE_Violation",
+      "phrase": "worker without hard hat",
+      "best_iou": 0.9243482598923036,
+      "classification": "correct",
+      "pointing_hit": true,
+      "other_overlapping_annotation_types": [],
+      "has_other_box_disjoint_from_targets": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "job": "C4",
+  "model": "gemma4:31b",
+  "mean_seconds": 7.246274370799801,
+  "n": 10,
+  "valid": 10,
+  "statuses": {
+    "valid": 10
+  },
+  "digest": "92808281a855666acf35743d49004bb30c810152cd004baf78f31b4578920e49",
+  "runtime": "0.40.18"
+}

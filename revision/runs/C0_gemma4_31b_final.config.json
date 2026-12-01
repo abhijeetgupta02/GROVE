@@ -1,0 +1,203 @@
+{
+  "config_hash": "d65de513d01f3ef953683ac1aa56e170f8b5e0d70be1b82eef9c6509305bb860",
+  "config": {
+    "version": 1,
+    "job": "C0",
+    "model": "gemma4:31b",
+    "part": "final",
+    "model_digest": "92808281a855666acf35743d49004bb30c810152cd004baf78f31b4578920e49",
+    "runtime": "0.40.18",
+    "seed": 20260422,
+    "state": "Photograph of a construction or industrial site. Judge only visible physical conditions. Safety equipment (guardrails, harnesses, hard hats, vests, barriers) and normal tools in safe use are NOT violations.",
+    "questions": [
+      [
+        "Fall_Hazard",
+        "Is a worker exposed to falling into an unguarded trench/opening or from an elevated edge, roof, ladder, or scaffold that lacks guardrails or a tied-off harness?"
+      ],
+      [
+        "PPE_Violation",
+        "Is a visible construction worker missing a required hard hat, high-visibility vest, eye protection, or task-specific protective gear (excluding fall harnesses)?"
+      ]
+    ],
+    "single_pass": "Inspect this construction site image for visible safety violations.\nJudge only visible physical conditions. Safety equipment (guardrails, harnesses, hard hats, vests, barriers) and normal tools in safe use are NOT violations.\nImage size: {W} x {H} pixels.\n\nAnswer for each category:\nFall_Hazard: Is a worker exposed to falling into an unguarded trench/opening or from an elevated edge, roof, ladder, or scaffold that lacks guardrails or a tied-off harness?\nElectrocution_Hazard: Is there an unprotected electrical hazard, such as damaged or exposed live wiring, makeshift power hookups, or work dangerously close to overhead power lines?\nPPE_Violation: Is a visible construction worker missing a required hard hat, high-visibility vest, eye protection, or task-specific protective gear (excluding fall harnesses)?\n\nFor each category give:\npresent: true only if the violation is clearly visible, otherwise false.\nevidence: one short clause describing what you see.\nbbox: [x1, y1, x2, y2] integer pixel coordinates of the violation, or [] if absent.\n\nReturn JSON only.",
+    "sp_options": {
+      "temperature": 0,
+      "num_ctx": 32768,
+      "num_predict": 1024,
+      "seed": 20260422
+    },
+    "sp_schema": {
+      "type": "object",
+      "required": [
+        "Fall_Hazard",
+        "Electrocution_Hazard",
+        "PPE_Violation"
+      ],
+      "properties": {
+        "Fall_Hazard": {
+          "$ref": "#/$defs/c"
+        },
+        "Electrocution_Hazard": {
+          "$ref": "#/$defs/c"
+        },
+        "PPE_Violation": {
+          "$ref": "#/$defs/c"
+        }
+      },
+      "$defs": {
+        "c": {
+          "type": "object",
+          "required": [
+            "present",
+            "evidence",
+            "bbox"
+          ],
+          "properties": {
+            "present": {
+              "type": "boolean"
+            },
+            "evidence": {
+              "type": "string"
+            },
+            "bbox": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      }
+    },
+    "sp_ladder": [
+      1024,
+      2048,
+      4096
+    ],
+    "token_options": {
+      "temperature": 0,
+      "num_predict": 1,
+      "seed": 20260422
+    },
+    "token_suffix": "Answer yes or no.",
+    "top_logprobs": 20,
+    "on_invalid": "no category decision; report completion",
+    "phrases": {
+      "Fall_Hazard": {
+        "f_fall_edge": "worker on elevated edge",
+        "f_fall_opening": "open trench or floor opening"
+      },
+      "PPE_Violation": {
+        "f_ppe_nohat": "worker without hard hat",
+        "f_ppe_novest": "worker without safety vest",
+        "f_ppe_noeye_glove": "worker using power tool"
+      }
+    },
+    "examples": [],
+    "coord_prompt": null,
+    "encoding": "Pillow 13 quality 95; verified against archived SHA-256",
+    "ids": [
+      "0013857",
+      "0011738",
+      "0006925",
+      "0011152",
+      "0012843",
+      "0011740",
+      "0005973",
+      "0012942",
+      "0009034",
+      "0012818",
+      "0005736",
+      "0006680",
+      "0010111",
+      "0005631",
+      "0008295",
+      "0011364",
+      "0009837",
+      "0013275",
+      "0005753",
+      "0013178",
+      "0005955",
+      "0010967",
+      "0012394",
+      "0010407",
+      "0013644",
+      "0013568",
+      "0009926",
+      "0007344",
+      "0006676",
+      "0008647",
+      "0010203",
+      "0013733",
+      "0006000",
+      "0006491",
+      "0006875",
+      "0007991",
+      "0005923",
+      "0006566",
+      "0013037",
+      "0010311",
+      "0012742",
+      "0012829",
+      "0012036",
+      "0009112",
+      "0008116",
+      "0006599",
+      "0010088",
+      "0006402",
+      "0006373",
+      "0012337",
+      "0008126",
+      "0004920",
+      "0011746",
+      "0010483",
+      "0006314",
+      "0013958",
+      "0010838",
+      "0013087",
+      "0009364",
+      "0007685",
+      "0013714",
+      "0008439",
+      "0008432",
+      "0005317",
+      "0010878",
+      "0004974",
+      "0010182",
+      "0005112",
+      "0010898",
+      "0009759",
+      "0008742",
+      "0005620",
+      "0007880",
+      "0005049",
+      "0012554",
+      "0006466",
+      "0009121",
+      "0007196",
+      "0013781",
+      "0005450",
+      "0011447",
+      "0007734",
+      "0011372",
+      "0010181",
+      "0012893",
+      "0011588",
+      "0006267",
+      "0006518",
+      "0006353",
+      "0012833",
+      "0006944",
+      "0005716",
+      "0006087",
+      "0007464",
+      "0006563",
+      "0006090",
+      "0010557",
+      "0012093",
+      "0007648",
+      "0007900"
+    ],
+    "ollama_build": "Official darwin tgz 015261f434d31d7f0781f8ba6b59cc8e1f70ecb562a4e6db44dfdd5e02f7e562"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "job": "C2",
+  "model": "google/owlv2-base-patch16-ensemble",
+  "calibration_thresholds": [
+    0.36,
+    0.1
+  ],
+  "calibration_hash": "147d2134a923b5d67532fff443cc3f5fe58a54ec3a878aa1cd944c424162a632"
+}

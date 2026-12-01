@@ -1,0 +1,115 @@
+{
+  "label": "post hoc (revision, Mac)",
+  "examples": [
+    [
+      "0012241",
+      {
+        "Fall_Hazard": {
+          "present": true,
+          "evidence": "Three workers on the roof are not wearing safety harnesses.",
+          "bbox": [
+            564,
+            342,
+            672,
+            549
+          ]
+        },
+        "PPE_Violation": {
+          "present": false,
+          "evidence": "",
+          "bbox": []
+        }
+      }
+    ],
+    [
+      "0011376",
+      {
+        "Fall_Hazard": {
+          "present": false,
+          "evidence": "",
+          "bbox": []
+        },
+        "PPE_Violation": {
+          "present": true,
+          "evidence": "The worker on the right is not wearing a hard hat. None of the workers wears a high-visibility vest when working at night.",
+          "bbox": [
+            1208,
+            307,
+            1556,
+            1060
+          ]
+        }
+      }
+    ],
+    [
+      "0009387",
+      {
+        "Fall_Hazard": {
+          "present": false,
+          "evidence": "",
+          "bbox": []
+        },
+        "PPE_Violation": {
+          "present": false,
+          "evidence": "",
+          "bbox": []
+        }
+      }
+    ]
+  ],
+  "metrics": {
+    "F1": [
+      0.7065669160432253,
+      0.6771491027383537,
+      0.7343036109064113
+    ],
+    "Fall F1": [
+      0.4232081911262799,
+      0.35015020089369536,
+      0.4934210526315789
+    ],
+    "Equipment F1": [
+      0.7978021978021979,
+      0.7688694450392229,
+      0.8256518455455938
+    ],
+    "Recall": [
+      0.8366141732283464,
+      0.8037368843529614,
+      0.8684262125902993
+    ],
+    "False alarms": [
+      38.2,
+      33.46762426258316,
+      43.06433670158524
+    ]
+  },
+  "difference_vs_single_pass": {
+    "F1": [
+      0.0642904932789976,
+      0.04304888566726195,
+      0.08618829806231933
+    ],
+    "Fall F1": [
+      0.014939457276150703,
+      -0.031209069877255784,
+      0.061517029333950014
+    ],
+    "Equipment F1": [
+      0.07236601782056329,
+      0.04800769792396121,
+      0.09695330365672378
+    ],
+    "Recall": [
+      -0.09645669291338588,
+      -0.125,
+      -0.06924604417985272
+    ],
+    "False alarms": [
+      -33.39999999999999,
+      -38.867441284433475,
+      -28.024193548387103
+    ]
+  },
+  "valid": 1000
+}

@@ -1,0 +1,14 @@
+{
+  "calibration": {
+    "equal_bytes": 500,
+    "total": 500
+  },
+  "final": {
+    "equal_bytes": 1000,
+    "total": 1000
+  },
+  "development": {
+    "equal_bytes": 203,
+    "total": 203
+  }
+}

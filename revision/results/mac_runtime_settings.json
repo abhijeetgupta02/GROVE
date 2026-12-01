@@ -1,0 +1,9 @@
+{
+  "unload_every_completed_images": 40,
+  "server_context_limit": 32768,
+  "sources": [
+    "code/revision_models.py",
+    "RESUME.sh"
+  ],
+  "source_interpretation": "Active configuration recorded read-only; ten-image d3 pilots preceded this server cap."
+}

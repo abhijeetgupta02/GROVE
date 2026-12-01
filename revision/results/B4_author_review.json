@@ -1,0 +1,114 @@
+{
+ "label": "post hoc (revision); single author review, not blinded to GROVE output; sample of 60 false alarms and 40 misses drawn with seed 20260422 from the final set",
+ "reviewer": "first author",
+ "groups": {
+  "false alarm / Fall_Hazard": {
+   "n": 18,
+   "counts": {
+    "OSHA hazard, not a dataset violation": 18
+   },
+   "share_95": {
+    "OSHA hazard, not a dataset violation": [
+     1.0,
+     0.824,
+     1.0
+    ]
+   }
+  },
+  "false alarm / PPE_Violation": {
+   "n": 42,
+   "counts": {
+    "OSHA hazard, not a dataset violation": 42
+   },
+   "share_95": {
+    "OSHA hazard, not a dataset violation": [
+     1.0,
+     0.916,
+     1.0
+    ]
+   }
+  },
+  "false alarm / all": {
+   "n": 60,
+   "counts": {
+    "OSHA hazard, not a dataset violation": 60
+   },
+   "share_95": {
+    "OSHA hazard, not a dataset violation": [
+     1.0,
+     0.94,
+     1.0
+    ]
+   }
+  },
+  "miss / Fall_Hazard": {
+   "n": 15,
+   "counts": {
+    "model error": 12,
+    "unclear": 3
+   },
+   "share_95": {
+    "model error": [
+     0.8,
+     0.548,
+     0.93
+    ],
+    "unclear": [
+     0.2,
+     0.07,
+     0.452
+    ]
+   }
+  },
+  "miss / PPE_Violation": {
+   "n": 25,
+   "counts": {
+    "dataset label wrong": 4,
+    "model error": 15,
+    "unclear": 6
+   },
+   "share_95": {
+    "dataset label wrong": [
+     0.16,
+     0.064,
+     0.347
+    ],
+    "model error": [
+     0.6,
+     0.407,
+     0.766
+    ],
+    "unclear": [
+     0.24,
+     0.115,
+     0.434
+    ]
+   }
+  },
+  "miss / all": {
+   "n": 40,
+   "counts": {
+    "dataset label wrong": 4,
+    "model error": 27,
+    "unclear": 9
+   },
+   "share_95": {
+    "dataset label wrong": [
+     0.1,
+     0.04,
+     0.231
+    ],
+    "model error": [
+     0.675,
+     0.52,
+     0.799
+    ],
+    "unclear": [
+     0.225,
+     0.123,
+     0.375
+    ]
+   }
+  }
+ }
+}

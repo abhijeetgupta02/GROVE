@@ -1,0 +1,181 @@
+{
+  "images": 10,
+  "questions": 16,
+  "ids": [
+    "0005949",
+    "0007339",
+    "0008386",
+    "0010522",
+    "0011839",
+    "0011972",
+    "0012203",
+    "0013105",
+    "0013947",
+    "0014007"
+  ],
+  "category_order": [
+    "Fall_Hazard",
+    "PPE_Violation"
+  ],
+  "thresholds": [
+    0.86,
+    0.8
+  ],
+  "order_comparisons": {
+    "original versus reversed": {
+      "maximum_absolute_difference": 0.0,
+      "category_decisions_changed": 0
+    },
+    "original versus shuffled": {
+      "maximum_absolute_difference": 0.0,
+      "category_decisions_changed": 0
+    },
+    "reversed versus shuffled": {
+      "maximum_absolute_difference": 0.0,
+      "category_decisions_changed": 0
+    }
+  },
+  "mean_absolute_workstation_difference": [
+    0.011250879277074261,
+    0.009367243026798162,
+    0.013184086924024768
+  ],
+  "workstation_decisions_agree": 20,
+  "total_decisions": 20,
+  "max_request_input_tokens": 21649,
+  "questions_by_order": {
+    "original": [
+      "Fall_Hazard",
+      "f_fall_edge",
+      "f_fall_opening",
+      "ok_fall_protected",
+      "Electrocution_Hazard",
+      "f_elec_wire",
+      "f_elec_lines",
+      "ok_elec_testing",
+      "PPE_Violation",
+      "f_worker",
+      "f_ppe_nohat",
+      "f_ppe_novest",
+      "f_ppe_noeye_glove",
+      "Housekeeping_Storage",
+      "f_house_trip",
+      "f_house_debris"
+    ],
+    "reversed": [
+      "f_house_debris",
+      "f_house_trip",
+      "Housekeeping_Storage",
+      "f_ppe_noeye_glove",
+      "f_ppe_novest",
+      "f_ppe_nohat",
+      "f_worker",
+      "PPE_Violation",
+      "ok_elec_testing",
+      "f_elec_lines",
+      "f_elec_wire",
+      "Electrocution_Hazard",
+      "ok_fall_protected",
+      "f_fall_opening",
+      "f_fall_edge",
+      "Fall_Hazard"
+    ],
+    "shuffled": [
+      "f_fall_opening",
+      "Fall_Hazard",
+      "Housekeeping_Storage",
+      "f_house_trip",
+      "f_fall_edge",
+      "PPE_Violation",
+      "f_elec_wire",
+      "ok_elec_testing",
+      "Electrocution_Hazard",
+      "f_house_debris",
+      "ok_fall_protected",
+      "f_worker",
+      "f_ppe_noeye_glove",
+      "f_elec_lines",
+      "f_ppe_novest",
+      "f_ppe_nohat"
+    ]
+  },
+  "workstation_digest": null,
+  "runtime": {
+    "at": "2026-11-24T14:13:17-05:00",
+    "model": "0.40.18",
+    "official_build_sha256": "015261f434d31d7f0781f8ba6b59cc8e1f70ecb562a4e6db44dfdd5e02f7e562",
+    "windows_ollama": "0.40.14",
+    "mac_arch": "arm64",
+    "macos": "27.2.1",
+    "chip": "Apple M3 Max",
+    "memory_bytes": 68719476736,
+    "free_disk_bytes": 717579993088,
+    "python": "3.11.9",
+    "modules": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pandas": "3.1.1",
+      "pyarrow": "26.0.1",
+      "pillow": "13.0.0",
+      "requests": "2.34.2",
+      "torch": "2.6.0",
+      "torchvision": "0.21.0",
+      "transformers": "4.45.2",
+      "open_clip_torch": "3.3.0",
+      "imagehash": "4.3.2",
+      "scikit-learn": "1.9.1",
+      "matplotlib": "3.11.2",
+      "onnxruntime": "1.32.0"
+    },
+    "models": {
+      "d3:27b": {
+        "digest": "66f8405a50c4cebb3ab86f6ad0bdf4554e03987b19045f9c0160cd9cb27c1b7c",
+        "downloaded_bytes": 28628920867,
+        "archived_digest_prefix": "bdde0a6212d6",
+        "archived_display_size": "29 GB",
+        "same_digest_prefix": false,
+        "details": {
+          "parent_model": "",
+          "format": "safetensors",
+          "family": "",
+          "families": null,
+          "parameter_size": "",
+          "quantization_level": "mxfp8",
+          "runner": "mlx"
+        }
+      },
+      "qwen3.5:27b": {
+        "digest": "2d2e4b8fc7c0479b70f8cba9fc8bdb49a3c9a43a8a6da3873b724c9fca4672ef",
+        "downloaded_bytes": 19763237532,
+        "archived_digest_prefix": "7653528ba5cb",
+        "archived_display_size": "17 GB",
+        "same_digest_prefix": false,
+        "details": {
+          "parent_model": "",
+          "format": "safetensors",
+          "family": "",
+          "families": null,
+          "parameter_size": "",
+          "quantization_level": "nvfp4",
+          "runner": "mlx"
+        }
+      },
+      "gemma4:31b": {
+        "digest": "92808281a855666acf35743d49004bb30c810152cd004baf78f31b4578920e49",
+        "downloaded_bytes": 19424434885,
+        "archived_digest_prefix": "6316f0629137",
+        "archived_display_size": "19 GB",
+        "same_digest_prefix": false,
+        "details": {
+          "parent_model": "",
+          "format": "safetensors",
+          "family": "",
+          "families": null,
+          "parameter_size": "",
+          "quantization_level": "",
+          "runner": "mlx"
+        }
+      }
+    }
+  }
+}

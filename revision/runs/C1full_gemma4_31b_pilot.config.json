@@ -1,0 +1,169 @@
+{
+  "config_hash": "dad9ff76b9a6ad00d3c7201df570b77fcf2dfe6a2e8063904ecbc5d02f0f2151",
+  "config": {
+    "version": 1,
+    "job": "C1full",
+    "model": "gemma4:31b",
+    "part": "pilot",
+    "model_digest": "92808281a855666acf35743d49004bb30c810152cd004baf78f31b4578920e49",
+    "runtime": "0.40.18",
+    "seed": 20260422,
+    "state": "Photograph of a construction or industrial site. Judge only visible physical conditions. Safety equipment (guardrails, harnesses, hard hats, vests, barriers) and normal tools in safe use are NOT violations.",
+    "questions": [
+      [
+        "Fall_Hazard",
+        "Is a worker exposed to falling into an unguarded trench/opening or from an elevated edge, roof, ladder, or scaffold that lacks guardrails or a tied-off harness?"
+      ],
+      [
+        "f_fall_edge",
+        "Is there an unprotected elevated edge, incomplete scaffold, or unsafe ladder with a worker at risk of falling?"
+      ],
+      [
+        "f_fall_opening",
+        "Is there an unbarricaded floor opening, roof opening, deep trench, or steep excavation edge that someone could fall into?"
+      ],
+      [
+        "ok_fall_protected",
+        "Are all elevated edges and openings protected by intact guardrails, barriers, or tied-off fall-arrest harnesses (or are there no elevated edges or trenches)?"
+      ],
+      [
+        "Electrocution_Hazard",
+        "Is there an unprotected electrical hazard, such as damaged or exposed live wiring, makeshift power hookups, or work dangerously close to overhead power lines?"
+      ],
+      [
+        "f_elec_wire",
+        "Are exposed, hanging, frayed, or makeshift electrical wires, cables, or open junction boxes left unprotected in the work area?"
+      ],
+      [
+        "f_elec_lines",
+        "Are workers, ladders, scaffolds, or cranes operating dangerously close to overhead energized power lines?"
+      ],
+      [
+        "ok_elec_testing",
+        "Is the only visible electrical equipment a panel being actively inspected or tested by a technician wearing protective gear (gloves, helmet, or face shield)?"
+      ],
+      [
+        "PPE_Violation",
+        "Is a visible construction worker missing a required hard hat, high-visibility vest, eye protection, or task-specific protective gear (excluding fall harnesses)?"
+      ],
+      [
+        "f_worker",
+        "Is at least one person or worker visible in the image?"
+      ],
+      [
+        "f_ppe_nohat",
+        "Is a visible worker in a construction zone not wearing a hard hat or helmet?"
+      ],
+      [
+        "f_ppe_novest",
+        "Is a visible worker in a construction zone not wearing a high-visibility vest or reflective jacket?"
+      ],
+      [
+        "f_ppe_noeye_glove",
+        "Is a visible worker operating a power tool, welding, cutting, or handling hazardous materials without eye/face protection or gloves?"
+      ],
+      [
+        "Housekeeping_Storage",
+        "Is there a slip, trip, or housekeeping violation, such as debris scattered on floors, cords/materials blocking walkways, wet/muddy walking surfaces, or unstable stacked materials?"
+      ],
+      [
+        "f_house_trip",
+        "Slip and Trip Hazard: are cords, hoses, pipes, tools, or loose materials obstructing a walking surface, stair, or passageway?"
+      ],
+      [
+        "f_house_debris",
+        "Housekeeping and Storage: is scrap, trash, rubble, or unstable/leaning stacked material scattered disorganized across the work area?"
+      ]
+    ],
+    "single_pass": "Inspect this construction site image for visible safety violations.\nJudge only visible physical conditions. Safety equipment (guardrails, harnesses, hard hats, vests, barriers) and normal tools in safe use are NOT violations.\nImage size: {W} x {H} pixels.\n\nAnswer for each category:\nFall_Hazard: Is a worker exposed to falling into an unguarded trench/opening or from an elevated edge, roof, ladder, or scaffold that lacks guardrails or a tied-off harness?\nElectrocution_Hazard: Is there an unprotected electrical hazard, such as damaged or exposed live wiring, makeshift power hookups, or work dangerously close to overhead power lines?\nPPE_Violation: Is a visible construction worker missing a required hard hat, high-visibility vest, eye protection, or task-specific protective gear (excluding fall harnesses)?\n\nFor each category give:\npresent: true only if the violation is clearly visible, otherwise false.\nevidence: one short clause describing what you see.\nbbox: [x1, y1, x2, y2] integer pixel coordinates of the violation, or [] if absent.\n\nReturn JSON only.",
+    "sp_options": {
+      "temperature": 0,
+      "num_ctx": 32768,
+      "num_predict": 1024,
+      "seed": 20260422
+    },
+    "sp_schema": {
+      "type": "object",
+      "required": [
+        "Fall_Hazard",
+        "Electrocution_Hazard",
+        "PPE_Violation"
+      ],
+      "properties": {
+        "Fall_Hazard": {
+          "$ref": "#/$defs/c"
+        },
+        "Electrocution_Hazard": {
+          "$ref": "#/$defs/c"
+        },
+        "PPE_Violation": {
+          "$ref": "#/$defs/c"
+        }
+      },
+      "$defs": {
+        "c": {
+          "type": "object",
+          "required": [
+            "present",
+            "evidence",
+            "bbox"
+          ],
+          "properties": {
+            "present": {
+              "type": "boolean"
+            },
+            "evidence": {
+              "type": "string"
+            },
+            "bbox": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      }
+    },
+    "sp_ladder": [
+      1024,
+      2048,
+      4096
+    ],
+    "token_options": {
+      "temperature": 0,
+      "num_predict": 1,
+      "seed": 20260422
+    },
+    "token_suffix": "Answer yes or no.",
+    "top_logprobs": 20,
+    "on_invalid": "no category decision; report completion",
+    "phrases": {
+      "Fall_Hazard": {
+        "f_fall_edge": "worker on elevated edge",
+        "f_fall_opening": "open trench or floor opening"
+      },
+      "PPE_Violation": {
+        "f_ppe_nohat": "worker without hard hat",
+        "f_ppe_novest": "worker without safety vest",
+        "f_ppe_noeye_glove": "worker using power tool"
+      }
+    },
+    "examples": [],
+    "coord_prompt": null,
+    "encoding": "Pillow 13 quality 95; verified against archived SHA-256",
+    "ids": [
+      "0013947",
+      "0014007",
+      "0005949",
+      "0013105",
+      "0011972",
+      "0012203",
+      "0010522",
+      "0007339",
+      "0008386",
+      "0011839"
+    ],
+    "ollama_build": "Official darwin tgz 015261f434d31d7f0781f8ba6b59cc8e1f70ecb562a4e6db44dfdd5e02f7e562"
+  }
+}

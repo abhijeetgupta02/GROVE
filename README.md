@@ -1,6 +1,6 @@
 # GROVE: Grounded Violation Evaluator for Visual Inspection
 
-Abhijeet Gupta, Shruti Singh, Vijayan Asari and Tam V. Nguyen, University of Dayton. Paper under review.
+Abhijeet Gupta, Shruti Singh, Vijayan Asari and Tam V. Nguyen, University of Dayton. Paper under review (revised December 2026).
 
 **Project page: https://abhijeetgupta02.github.io/GROVE/** · Archive of this release: https://doi.org/10.5281/zenodo.24145023
 
@@ -10,7 +10,7 @@ This repository holds the website, the run code and every saved output behind th
 
 ## Main result
 
-Frozen evaluation on 1,000 unseen ConstructionSite10k images, scored once (Fall and protective equipment):
+Evaluation fixed in advance on 1,000 unseen ConstructionSite10k images, scored once (Fall and protective equipment):
 
 | System | Micro-F1 [95% interval] | False alarms per 100 violation-free images |
 |---|---|---|
@@ -33,6 +33,7 @@ GROVE minus the baseline: +0.060 [+0.030, +0.091]. The gain comes from calibrate
 | `results/`, `results_posthoc/` | Scores and intervals at full precision; `results_posthoc/` holds the analyses made after final scoring |
 | `reports/` | Readable report of each experiment; `PAPER_TABLES_v2.md` gathers the tables |
 | `paper_figures/` | Script and file of the paper's Figure 4 |
+| `revision/` | Analyses added for the revision, all post hoc: probability scores from general models, example photos, detectors alone, a trained equipment detector, boxes in native format, threshold and similarity checks, and the review of sampled errors. See `revision/README.md` |
 
 Where each table of the paper comes from:
 
@@ -45,6 +46,8 @@ Where each table of the paper comes from:
 | Table 7 (confidence baselines, post hoc) | `results_posthoc/confidence_baseline.json`, `results_posthoc/confidence_signed.json` |
 | Table 8 (evidence grounding) | `results/e31_38.json`, `results/e45.json`, `results/e54_final.json` |
 | Table 9 (speed and memory) | `results/e56_speed.json`, `results/gpu_peaks.json` |
+| Revised paper, Section 4.7 and Table 8 (comparisons added after scoring) | `revision/results/C1_*.json`, `revision/results/C1full*.json`, `revision/results/C2*.json`, `revision/results/C3.json`, `revision/results/C6.json` |
+| Revised paper, Sections 4.2–4.5 and 4.8 (added checks) | `revision/results/A2.json`, `A3.json`, `B1.json`, `B2.json`, `B3.json`, `B4_author_review.json`, `B5.json`, `C4.json` |
 
 ## Checking the numbers
 

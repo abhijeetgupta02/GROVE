@@ -1,0 +1,12 @@
+{
+  "job": "C2",
+  "model": "google/owlv2-base-patch16-ensemble",
+  "mean_seconds": 0.5331192871992243,
+  "n": 10,
+  "valid": 10,
+  "statuses": {
+    "valid": 10
+  },
+  "digest": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+  "runtime": "torch 2.6.0 / transformers 4.45.2"
+}

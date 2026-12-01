@@ -1,0 +1,24 @@
+{
+  "job": "C1",
+  "model": "gemma4:31b",
+  "calibration_thresholds": [
+    0.98,
+    0.98
+  ],
+  "calibration_hash": "1c133fb6a66abe8ab23bb822d0b5b425fdea44ac6ac469981191d04a8a7550ef",
+  "prevalence_118_thresholds": [
+    0.98,
+    0.98
+  ],
+  "fixed_control_threshold": 0.5,
+  "development_thresholds": [
+    0.18,
+    0.02,
+    0.98
+  ],
+  "development_categories": [
+    "Fall_Hazard",
+    "Electrocution_Hazard",
+    "PPE_Violation"
+  ]
+}

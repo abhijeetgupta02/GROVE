@@ -1,0 +1,12 @@
+{
+  "job": "C6",
+  "model": "constructelligence/construction-site-safety-hazards",
+  "mean_seconds": 0.0945574501001829,
+  "n": 10,
+  "valid": 10,
+  "statuses": {
+    "valid": 10
+  },
+  "digest": "79673cff5a8bb249fc8ec9cca3daa19e2ef95191",
+  "runtime": "ONNX Runtime 1.32.0"
+}

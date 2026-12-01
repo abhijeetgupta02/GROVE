@@ -1,0 +1,10 @@
+from revision_metrics import *
+d=cohort('final');y=d['Y'];P=d['pred']['GROVE'];W=weights(d['groups']);ours=[]
+for j,k in enumerate(CATS):
+    pi=gs.fixed(P,y)[:,j];draw=W@pi;t=pi.sum(0)
+    ours.append({'category':k,'precision':band(gs.prec(t),draw[:,0]/(draw[:,0]+draw[:,1])),'recall':band(gs.rec(t),draw[:,0]/(draw[:,0]+draw[:,2]))})
+external={'GPT4V':[[.204,.764],[.027,.857],[.053,.877]],'GPT4V five-shot':[[.182,.894],[.054,.857],[.043,.892]],'Gemini-2.5 five-shot':[[.256,.817],[.088,.760],[.070,.397]],'Qwen 7B':[[.129,.715],[.023,.480],[.034,.397]]}
+url='https://doi.org/10.1017/dce.2026.10044'
+save('D2',dict(label=TAG,GROVE=ours,external_table_7=external,source=url,external_columns=['rule 1: precision and recall','rule 2: precision and recall','rule 3: precision and recall']))
+report('D2',f'# Comparison with Chen and Zou\n\nThe published Table 7 reports separate precision and recall for rules 1, 2 and 3. The figures below convert the published percentages to proportions. The paper includes additional systems. It does not give paired intervals or an aggregate for the union of rules 2 and 3. [Published paper]({url})\n\n'+lines_table(['Published system','Equipment (rule 1), precision / recall','Rule 2, precision / recall','Rule 3, precision / recall'],[[m,*[' / '.join(f'{x:.3f}' for x in z) for z in s]] for m,s in external.items()])+f'\n\n**{TAG}**. GROVE on the balanced 1,000-image sample drawn from the upstream training partition:\n\n'+lines_table(['GROVE category','Precision [95% interval]','Recall [95% interval]'],[[v['category'],fmt(v['precision']),fmt(v['recall'])] for v in ours])+'\n\nRule 1 is the closest label match. Chen and Zou evaluate their own benchmark split with four separate rules and include few-shot prompt conditions. GROVE calibrates on 500 target images, uses a balanced final sample and merges rules 2 and 3 into Fall. Different prevalence changes precision. These are descriptive comparisons across studies, and the published aggregate numbers cannot support a paired performance difference.')
+

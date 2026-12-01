@@ -1,0 +1,9 @@
+{
+  "job": "C2",
+  "model": "IDEA-Research/grounding-dino-tiny",
+  "calibration_thresholds": [
+    0.96,
+    0.44
+  ],
+  "calibration_hash": "37dd6db08f7704a18e961e82ca7e4b57f5512a695f01f68a2a3c50a2f082a2af"
+}

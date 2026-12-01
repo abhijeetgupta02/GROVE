@@ -1,0 +1,41 @@
+{
+  "label": "post hoc (revision, Mac)",
+  "systems": {
+    "gemma4:31b": {
+      "part": "final",
+      "n": 100,
+      "both_valid": 100,
+      "agreement": [
+        0.9166666666666667,
+        0.8833333333333335,
+        0.9466666666666668
+      ],
+      "all_categories_same": [
+        0.77,
+        0.68,
+        0.85
+      ],
+      "mean_absolute_probability_difference": null
+    },
+    "d3:27b": {
+      "part": "calibration",
+      "n": 100,
+      "both_valid": 100,
+      "agreement": [
+        0.985,
+        0.96,
+        1.0
+      ],
+      "all_categories_same": [
+        0.98,
+        0.95,
+        1.0
+      ],
+      "mean_absolute_probability_difference": [
+        0.010468066955667939,
+        0.009737934407505096,
+        0.011226482988014935
+      ]
+    }
+  }
+}

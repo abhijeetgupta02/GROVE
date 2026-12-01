@@ -1,0 +1,50 @@
+{
+  "C1_gemma4_31b_calibration.jsonl": {
+    "expected": 500,
+    "valid": 500,
+    "failed_attempts": 5,
+    "recovered_attempts": 5
+  },
+  "C1_gemma4_31b_development.jsonl": {
+    "expected": 203,
+    "valid": 203,
+    "failed_attempts": 2,
+    "recovered_attempts": 2
+  },
+  "C1_gemma4_31b_final.jsonl": {
+    "expected": 1000,
+    "valid": 1000,
+    "failed_attempts": 5,
+    "recovered_attempts": 5
+  },
+  "C1_gemma4_31b_pilot.jsonl": {
+    "expected": 10,
+    "valid": 10,
+    "failed_attempts": 0,
+    "recovered_attempts": 0
+  },
+  "C1_qwen3.5_27b_calibration.jsonl": {
+    "expected": 500,
+    "valid": 500,
+    "failed_attempts": 0,
+    "recovered_attempts": 0
+  },
+  "C1_qwen3.5_27b_development.jsonl": {
+    "expected": 203,
+    "valid": 203,
+    "failed_attempts": 0,
+    "recovered_attempts": 0
+  },
+  "C1_qwen3.5_27b_final.jsonl": {
+    "expected": 1000,
+    "valid": 440,
+    "failed_attempts": 0,
+    "recovered_attempts": 0
+  },
+  "C1_qwen3.5_27b_pilot.jsonl": {
+    "expected": 10,
+    "valid": 10,
+    "failed_attempts": 0,
+    "recovered_attempts": 0
+  }
+}

@@ -1,0 +1,485 @@
+{
+  "label": "post hoc (revision, Mac)",
+  "groups": {
+    "illumination = night | Both categories": {
+      "images": 58,
+      "positive_pairs": 54,
+      "positive_images": 54,
+      "recall": [
+        0.3888888888888889,
+        0.26306042884990255,
+        0.5283018867924528
+      ],
+      "f1": [
+        0.5384615384615384,
+        0.39436619718309857,
+        0.6666666666666666
+      ],
+      "descriptive": false
+    },
+    "illumination = night | Fall": {
+      "images": 58,
+      "positive_pairs": 1,
+      "positive_images": 1,
+      "recall": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "f1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "descriptive": true
+    },
+    "illumination = night | Equipment": {
+      "images": 58,
+      "positive_pairs": 53,
+      "positive_images": 53,
+      "recall": [
+        0.39622641509433965,
+        0.2641509433962264,
+        0.5370370370370371
+      ],
+      "f1": [
+        0.5675675675675675,
+        0.417910447761194,
+        0.6987951807228916
+      ],
+      "descriptive": false
+    },
+    "illumination = normal lighting | Both categories": {
+      "images": 794,
+      "positive_pairs": 382,
+      "positive_images": 375,
+      "recall": [
+        0.7774869109947644,
+        0.7331336111030877,
+        0.8199486288821469
+      ],
+      "f1": [
+        0.7191283292978208,
+        0.6848321331912757,
+        0.7529425871067852
+      ],
+      "descriptive": false
+    },
+    "illumination = normal lighting | Fall": {
+      "images": 794,
+      "positive_pairs": 75,
+      "positive_images": 75,
+      "recall": [
+        0.4666666666666667,
+        0.3561643835616438,
+        0.5806451612903226
+      ],
+      "f1": [
+        0.4430379746835443,
+        0.34394904458598724,
+        0.538861654928485
+      ],
+      "descriptive": false
+    },
+    "illumination = normal lighting | Equipment": {
+      "images": 794,
+      "positive_pairs": 307,
+      "positive_images": 307,
+      "recall": [
+        0.8534201954397395,
+        0.8137914131169709,
+        0.8930856778352246
+      ],
+      "f1": [
+        0.7844311377245509,
+        0.7484066025560967,
+        0.8175182481751825
+      ],
+      "descriptive": false
+    },
+    "illumination = overexposed | Both categories": {
+      "images": 42,
+      "positive_pairs": 19,
+      "positive_images": 19,
+      "recall": [
+        0.6842105263157895,
+        0.47058823529411764,
+        0.8823529411764706
+      ],
+      "f1": [
+        0.6046511627906976,
+        0.42424242424242425,
+        0.76
+      ],
+      "descriptive": true
+    },
+    "illumination = overexposed | Fall": {
+      "images": 42,
+      "positive_pairs": 5,
+      "positive_images": 5,
+      "recall": [
+        0.4,
+        0.0,
+        1.0
+      ],
+      "f1": [
+        0.4444444444444444,
+        0.0,
+        0.8
+      ],
+      "descriptive": true
+    },
+    "illumination = overexposed | Equipment": {
+      "images": 42,
+      "positive_pairs": 14,
+      "positive_images": 14,
+      "recall": [
+        0.7857142857142857,
+        0.5454545454545454,
+        1.0
+      ],
+      "f1": [
+        0.6470588235294118,
+        0.4389862804878049,
+        0.8108108108108109
+      ],
+      "descriptive": true
+    },
+    "illumination = underexposed | Both categories": {
+      "images": 106,
+      "positive_pairs": 53,
+      "positive_images": 52,
+      "recall": [
+        0.7358490566037735,
+        0.618168449197861,
+        0.8448275862068966
+      ],
+      "f1": [
+        0.7289719626168224,
+        0.622943086916177,
+        0.82
+      ],
+      "descriptive": false
+    },
+    "illumination = underexposed | Fall": {
+      "images": 106,
+      "positive_pairs": 14,
+      "positive_images": 14,
+      "recall": [
+        0.35714285714285715,
+        0.1,
+        0.625
+      ],
+      "f1": [
+        0.5,
+        0.18181818181818182,
+        0.7369395711500978
+      ],
+      "descriptive": true
+    },
+    "illumination = underexposed | Equipment": {
+      "images": 106,
+      "positive_pairs": 39,
+      "positive_images": 39,
+      "recall": [
+        0.8717948717948718,
+        0.7567567567567568,
+        0.9696969696969697
+      ],
+      "f1": [
+        0.7816091954022989,
+        0.6666666666666666,
+        0.8686868686868687
+      ],
+      "descriptive": false
+    },
+    "camera_distance = long distance | Both categories": {
+      "images": 46,
+      "positive_pairs": 18,
+      "positive_images": 18,
+      "recall": [
+        0.7222222222222222,
+        0.5,
+        0.9230769230769231
+      ],
+      "f1": [
+        0.7647058823529411,
+        0.5624375,
+        0.9166666666666666
+      ],
+      "descriptive": true
+    },
+    "camera_distance = long distance | Fall": {
+      "images": 46,
+      "positive_pairs": 4,
+      "positive_images": 4,
+      "recall": [
+        0.5,
+        0.0,
+        1.0
+      ],
+      "f1": [
+        0.5714285714285714,
+        0.0,
+        1.0
+      ],
+      "descriptive": true
+    },
+    "camera_distance = long distance | Equipment": {
+      "images": 46,
+      "positive_pairs": 14,
+      "positive_images": 14,
+      "recall": [
+        0.7857142857142857,
+        0.5384615384615384,
+        1.0
+      ],
+      "f1": [
+        0.8148148148148148,
+        0.6153846153846154,
+        0.9523809523809523
+      ],
+      "descriptive": true
+    },
+    "camera_distance = mid distance | Both categories": {
+      "images": 727,
+      "positive_pairs": 369,
+      "positive_images": 363,
+      "recall": [
+        0.7046070460704607,
+        0.6552608892921961,
+        0.7506851212385687
+      ],
+      "f1": [
+        0.6933333333333334,
+        0.653746591079903,
+        0.7312675891777664
+      ],
+      "descriptive": false
+    },
+    "camera_distance = mid distance | Fall": {
+      "images": 727,
+      "positive_pairs": 83,
+      "positive_images": 83,
+      "recall": [
+        0.4457831325301205,
+        0.3372093023255814,
+        0.5540540540540541
+      ],
+      "f1": [
+        0.4774193548387097,
+        0.375,
+        0.5714285714285714
+      ],
+      "descriptive": false
+    },
+    "camera_distance = mid distance | Equipment": {
+      "images": 727,
+      "positive_pairs": 286,
+      "positive_images": 286,
+      "recall": [
+        0.7797202797202797,
+        0.7305149204727857,
+        0.8263677728568828
+      ],
+      "f1": [
+        0.7495798319327731,
+        0.7085426143678655,
+        0.7875020424836601
+      ],
+      "descriptive": false
+    },
+    "camera_distance = short distance | Both categories": {
+      "images": 227,
+      "positive_pairs": 121,
+      "positive_images": 119,
+      "recall": [
+        0.8016528925619835,
+        0.7288135593220338,
+        0.8682221542227663
+      ],
+      "f1": [
+        0.7185185185185186,
+        0.6586345381526104,
+        0.7730496453900709
+      ],
+      "descriptive": false
+    },
+    "camera_distance = short distance | Fall": {
+      "images": 227,
+      "positive_pairs": 8,
+      "positive_images": 8,
+      "recall": [
+        0.375,
+        0.0,
+        0.75
+      ],
+      "f1": [
+        0.20689655172413793,
+        0.0,
+        0.40025641025641123
+      ],
+      "descriptive": true
+    },
+    "camera_distance = short distance | Equipment": {
+      "images": 227,
+      "positive_pairs": 113,
+      "positive_images": 113,
+      "recall": [
+        0.831858407079646,
+        0.7603223140495868,
+        0.8983050847457628
+      ],
+      "f1": [
+        0.7800829875518672,
+        0.7179425837320574,
+        0.8333333333333334
+      ],
+      "descriptive": false
+    },
+    "Size <1% | Both categories": {
+      "images": 201,
+      "positive_pairs": 201,
+      "positive_images": 201,
+      "recall": [
+        0.7761194029850746,
+        0.7164179104477612,
+        0.8308457711442786
+      ],
+      "f1": [
+        0.8571428571428571,
+        0.8160919540229885,
+        0.893048128342246
+      ],
+      "descriptive": false
+    },
+    "Size <1% | Fall": {
+      "images": 201,
+      "positive_pairs": 13,
+      "positive_images": 13,
+      "recall": [
+        0.46153846153846156,
+        0.16666666666666666,
+        0.75
+      ],
+      "f1": [
+        0.48,
+        0.19047619047619047,
+        0.6956521739130435
+      ],
+      "descriptive": true
+    },
+    "Size <1% | Equipment": {
+      "images": 201,
+      "positive_pairs": 188,
+      "positive_images": 188,
+      "recall": [
+        0.7978723404255319,
+        0.7368421052631579,
+        0.8548407989303025
+      ],
+      "f1": [
+        0.8849557522123894,
+        0.8458960736692978,
+        0.9195402298850575
+      ],
+      "descriptive": false
+    },
+    "Size 1% to <10% | Both categories": {
+      "images": 200,
+      "positive_pairs": 203,
+      "positive_images": 200,
+      "recall": [
+        0.7192118226600985,
+        0.655,
+        0.7815533980582524
+      ],
+      "f1": [
+        0.7724867724867724,
+        0.7223719676549866,
+        0.8198499039882852
+      ],
+      "descriptive": false
+    },
+    "Size 1% to <10% | Fall": {
+      "images": 200,
+      "positive_pairs": 32,
+      "positive_images": 32,
+      "recall": [
+        0.34375,
+        0.17857142857142858,
+        0.5151515151515151
+      ],
+      "f1": [
+        0.38596491228070173,
+        0.21052631578947367,
+        0.5396825396825397
+      ],
+      "descriptive": false
+    },
+    "Size 1% to <10% | Equipment": {
+      "images": 200,
+      "positive_pairs": 171,
+      "positive_images": 171,
+      "recall": [
+        0.7894736842105263,
+        0.7241379310344828,
+        0.850014367816092
+      ],
+      "f1": [
+        0.8411214953271028,
+        0.7935457429931254,
+        0.8821752265861027
+      ],
+      "descriptive": false
+    },
+    "Size 10% or larger | Both categories": {
+      "images": 99,
+      "positive_pairs": 104,
+      "positive_images": 99,
+      "recall": [
+        0.6538461538461539,
+        0.5588169051404346,
+        0.7451026637069923
+      ],
+      "f1": [
+        0.6868686868686869,
+        0.6145833333333334,
+        0.75
+      ],
+      "descriptive": false
+    },
+    "Size 10% or larger | Fall": {
+      "images": 99,
+      "positive_pairs": 50,
+      "positive_images": 50,
+      "recall": [
+        0.5,
+        0.36538461538461536,
+        0.64
+      ],
+      "f1": [
+        0.6172839506172839,
+        0.4856926406926407,
+        0.7291666666666666
+      ],
+      "descriptive": false
+    },
+    "Size 10% or larger | Equipment": {
+      "images": 99,
+      "positive_pairs": 54,
+      "positive_images": 54,
+      "recall": [
+        0.7962962962962963,
+        0.6833333333333333,
+        0.9000409836065576
+      ],
+      "f1": [
+        0.7350427350427351,
+        0.6326530612244898,
+        0.8181997136721547
+      ],
+      "descriptive": false
+    }
+  }
+}

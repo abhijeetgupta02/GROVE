@@ -1,0 +1,12 @@
+{
+  "job": "C0",
+  "model": "d3:27b",
+  "mean_seconds": 91.7147694624,
+  "n": 10,
+  "valid": 10,
+  "statuses": {
+    "valid": 10
+  },
+  "digest": "66f8405a50c4cebb3ab86f6ad0bdf4554e03987b19045f9c0160cd9cb27c1b7c",
+  "runtime": "0.40.18"
+}

@@ -1,0 +1,25 @@
+{
+  "label": "post hoc (revision, Mac)",
+  "sets": {
+    "calibration": {
+      "alarms": 179,
+      "negatives": 250,
+      "images_with_alarm": 142,
+      "rate": [
+        71.6,
+        62.69826007326007,
+        80.46022805330402
+      ]
+    },
+    "final": {
+      "alarms": 358,
+      "negatives": 500,
+      "images_with_alarm": 274,
+      "rate": [
+        71.6,
+        65.16318855599522,
+        78.2531353584327
+      ]
+    }
+  }
+}

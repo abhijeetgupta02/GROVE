@@ -1,0 +1,195 @@
+{
+  "label": "post hoc (revision, Mac)",
+  "model": "google/owlv2-base-patch16-ensemble",
+  "conclusion": "Previously reported coordinates and results verified.",
+  "correction_applied": false,
+  "target_sizes_argument": null,
+  "normalized_xyxy_scale": "[S,S,S,S], S=max(W,H); clip to [W,H,W,H]",
+  "archived_and_current_detector_ast_sha256": "d33a8606ba49c5febea902a079636e2da3e4d567d84ce1c7a22f8c0357db83ce",
+  "parquet_vs_input_and_metadata_size_matches": 1000,
+  "non_square": 987,
+  "images": 1000,
+  "near_copy_groups": 988,
+  "draws": 4000,
+  "seed": 20260422,
+  "interval": "Paired by near-copy group, 95% percentile.",
+  "selection": "Highest-scoring fixed phrase within a category, retained when its score reaches the original calibration threshold.",
+  "matching": "One-to-one within image and category at each IoU cutoff.",
+  "models": {
+    "google/owlv2-base-patch16-ensemble": {
+      "runtime": "torch 2.6.0 / transformers 4.45.2",
+      "checkpoint": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+      "thresholds": [
+        0.36,
+        0.1
+      ],
+      "identification_micro_F1": [
+        0.5620736698499318,
+        0.5301029593244126,
+        0.5929919137466307
+      ],
+      "in_bounds_phrase_boxes": 5000,
+      "interior_short_axis_coordinates": 9653,
+      "roundtrip_square_side": 9653,
+      "roundtrip_short_side": 8910
+    },
+    "IDEA-Research/grounding-dino-tiny": {
+      "runtime": "torch 2.6.0 / transformers 4.45.2",
+      "checkpoint": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+      "thresholds": [
+        0.96,
+        0.44
+      ],
+      "identification_micro_F1": [
+        0.5425824175824175,
+        0.5103448275862069,
+        0.5750854860076171
+      ],
+      "in_bounds_phrase_boxes": 5000,
+      "interior_short_axis_coordinates": 9869,
+      "roundtrip_square_side": 8972,
+      "roundtrip_short_side": 9869
+    }
+  },
+  "processor_checks": {
+    "transformers": "4.45.2",
+    "OWLv2_reference_checks": 10,
+    "GroundingDINO_single_image_masks_all_valid": 10
+  },
+  "results": {
+    "0.5": {
+      "GROVE": {
+        "matched": 240,
+        "predicted": 546,
+        "reference": 894,
+        "F1": [
+          0.3333333333333333,
+          0.30196915089887155,
+          0.36499004580191147
+        ],
+        "GROVE_minus": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "google/owlv2-base-patch16-ensemble": {
+        "matched": 10,
+        "predicted": 958,
+        "reference": 894,
+        "F1": [
+          0.01079913606911447,
+          0.0050558683783589915,
+          0.017710563820912132
+        ],
+        "GROVE_minus": [
+          0.32253419726421884,
+          0.29115639525301545,
+          0.3552604142178586
+        ]
+      },
+      "IDEA-Research/grounding-dino-tiny": {
+        "matched": 269,
+        "predicted": 948,
+        "reference": 894,
+        "F1": [
+          0.2920738327904452,
+          0.26688098620320655,
+          0.31774082180779745
+        ],
+        "GROVE_minus": [
+          0.04125950054288813,
+          0.01895203435718303,
+          0.06498932881203517
+        ]
+      },
+      "OWLv2 hypothetical extra stretch": {
+        "matched": 1,
+        "predicted": 958,
+        "reference": 894,
+        "F1": [
+          0.0010799136069114472,
+          0.0,
+          0.0033223051508821013
+        ],
+        "GROVE_minus": [
+          0.33225341972642186,
+          0.3010463476188318,
+          0.36389163178772943
+        ]
+      }
+    },
+    "0.3": {
+      "GROVE": {
+        "matched": 253,
+        "predicted": 546,
+        "reference": 894,
+        "F1": [
+          0.35138888888888886,
+          0.31956313351485366,
+          0.3839475547165359
+        ],
+        "GROVE_minus": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "google/owlv2-base-patch16-ensemble": {
+        "matched": 22,
+        "predicted": 958,
+        "reference": 894,
+        "F1": [
+          0.023758099352051837,
+          0.014973061961775138,
+          0.033937943207022585
+        ],
+        "GROVE_minus": [
+          0.327630789536837,
+          0.2955497436177856,
+          0.3603042708691103
+        ]
+      },
+      "IDEA-Research/grounding-dino-tiny": {
+        "matched": 273,
+        "predicted": 948,
+        "reference": 894,
+        "F1": [
+          0.2964169381107492,
+          0.27112689133609974,
+          0.3218923370437981
+        ],
+        "GROVE_minus": [
+          0.054971950778139655,
+          0.03038767621596831,
+          0.08097245885329313
+        ]
+      },
+      "OWLv2 hypothetical extra stretch": {
+        "matched": 8,
+        "predicted": 958,
+        "reference": 894,
+        "F1": [
+          0.008639308855291577,
+          0.0032501829156758736,
+          0.01513595502327897
+        ],
+        "GROVE_minus": [
+          0.3427495800335973,
+          0.31160653602907085,
+          0.3748519525555988
+        ]
+      }
+    }
+  },
+  "size_diagnostic": {
+    "reported_image_categories_with_reference": 412,
+    "predicted_area_below_half_of_smallest_reference_area": 352
+  },
+  "visual_check": {
+    "directory": "private/C2_owlv2_box_check/",
+    "images": 10,
+    "sample": "Seeded shuffled IDs, cycled through orientation and category, distinct nonsquare final images with a reference and a thresholded OWLv2 prediction; selected without IoU."
+  },
+  "extra_stretch_status": "Diagnostic only. The saved coordinates already use square-side scaling."
+}
