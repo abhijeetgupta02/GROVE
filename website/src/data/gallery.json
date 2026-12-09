@@ -51,7 +51,7 @@
  "weights_source": "freeze/freeze_2.json (weights)",
  "caption_source": null,
  "dataset_citation": "@misc{chen2025largepretrainedvisionlanguage,\n  title        = {Are Large Pre-trained Vision Language Models Effective Construction Safety Inspectors?}, \n  author       = {Xuezheng Chen and Zhengbo Zou},\n  year         = {2025},\n  eprint       = {2508.11011},\n  archivePrefix= {arXiv},\n  primaryClass = {cs.CV},\n  url          = {https://arxiv.org/abs/2508.11011},\n}",
- "box_note": "Boxes are stored as fractions of the image width and height. gemma4:31b boxes are drawn as written, read as pixel coordinates (the frozen rule).",
+ "box_note": "Boxes are stored as fractions of the image width and height. gemma4:31b boxes are drawn as written, read as pixel coordinates (the fixed rule).",
  "sources": {
   "scores": "runs/e12/d3_27b__h.jsonl (GROVE), runs/e11/d3_27b__m.jsonl (main questions), runs/e09/gemma4_31b__sp.jsonl (gemma4:31b)",
   "boxes": "results/e31_38.json -> items.31 fixed phrases (new examples); results/gcache_gdino.jsonl (original examples)",
