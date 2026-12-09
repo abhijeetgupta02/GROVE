@@ -3,7 +3,7 @@
 title: "GROVE: Grounded Violation Evaluator for Visual Inspection"
 theme: device
 favicon: favicon.svg
-description: "GROVE flags safety violations in construction-site photos with a fixed set of yes/no questions, a frozen formula and an evidence box per alert."
+description: "GROVE flags safety violations in construction-site photos with a fixed set of yes/no questions, a fixed formula and an evidence box per alert."
 thumbnail: social-preview.png
 ---
 
@@ -46,7 +46,7 @@ A single-pass vision-language model (<span class="font-mono">gemma4:31b</span>) 
 
 <Section id="how" title="How it works">
 
-A vision-language decision model (<span class="font-mono">d3:27b</span>) answers <Num k="setup.question_count_h" as="int" /> fixed yes/no questions about the photo with a probability each: a main question per category, fact questions (for example, an unprotected edge or a worker without a hard hat) and protection questions. A formula with weights frozen before any test image was scored combines them into one score per category, and a threshold per category turns the score into an alert. For each alert a fixed phrase is sent to GroundingDINO (with DETR and OpenCLIP as a fallback) to find the evidence box. Click through the steps for one selected example.
+A vision-language decision model (<span class="font-mono">d3:27b</span>) answers <Num k="setup.question_count_h" as="int" /> fixed yes/no questions about the photo with a probability each: a main question per category, fact questions (for example, an unprotected edge or a worker without a hard hat) and protection questions. A formula with weights fixed before any test image was scored combines them into one score per category, and a threshold per category turns the score into an alert. For each alert a fixed phrase is sent to GroundingDINO (with DETR and OpenCLIP as a fallback) to find the evidence box. Click through the steps for one selected example.
 
 <HowItWorks client:visible base={base} />
 </Section>
@@ -79,10 +79,24 @@ On the development images, dropping the protection term (<Num k="dev.removal.17.
 
 ### Evidence boxes
 
-Under the frozen rule, a single-pass box counts only as pixel coordinates inside the image; read that way, the single-pass boxes almost never match a labeled box. Many of them fit a 0&ndash;1000 grid instead. Read on that grid, <span class="font-mono">qwen3.5:27b</span>&rsquo;s boxes reach about GROVE&rsquo;s top-box F1 on the final images (<Num k="final.box.qwen_grid.0.5.f1" /> against <Num k="final.box.grove.0.5.f1" />)<PostHoc />; this matches GROVE on this set and does not show better localization in general.
+Under the fixed rule, a single-pass box counts only as pixel coordinates inside the image; read that way, the single-pass boxes almost never match a labeled box. Many of them fit a 0&ndash;1000 grid instead. Read on that grid, <span class="font-mono">qwen3.5:27b</span>&rsquo;s boxes reach about GROVE&rsquo;s top-box F1 on the final images (<Num k="final.box.qwen_grid.0.5.f1" /> against <Num k="final.box.grove.0.5.f1" />)<PostHoc />; this matches GROVE on this set and does not show better localization in general.
 
 </div>
 <Grounding client:visible />
+</Section>
+
+<Section id="checks" title="More checks">
+
+These checks were made after the final images had been scored<PostHoc />. They change no threshold or result above.
+
+- **Another image collection.** On <Num k="more.pictor.n_test" as="int" /> test photographs from Pictor-v3 (<Num k="more.pictor.n_all" as="int" /> crowd-sourced photographs from other sites and cameras), which labels only a worker without a hard hat, GROVE&rsquo;s hard-hat question reached F1 <Num k="more.pictor.fact.cs10k" ci /> with the ConstructionSite10k threshold, <Num k="more.pictor.fact.dev" ci /> with the development threshold and <Num k="more.pictor.fact.p400" ci /> with a threshold fit on 400 Pictor-v3 photographs. Twenty-five labeled photographs gave a mean of <Num k="more.pictor.fact.p25" />. The threshold has to follow the label rule of the new collection, and a few dozen labeled photographs are enough to set it.
+- **Formula weights.** Over <Num k="more.weights.n" as="int" /> settings of the weights, with the thresholds refit each time, final micro-F1 ranged from <Num k="more.weights.f1_lo" /> to <Num k="more.weights.f1_hi" />. Weights learned together with the thresholds reached <Num k="more.weights.learned.f1" /> with <Num k="more.weights.learned.fa" d={1} /> false alarms per 100 hazard-free images.
+- **Calibration.** GROVE&rsquo;s raw scores run high: the expected calibration error is <Num k="more.cal.ece.fall.raw" /> for Fall and <Num k="more.cal.ece.ppe.raw" /> for protective equipment. Isotonic regression fit on the calibration images brings it to <Num k="more.cal.ece.fall.iso" /> and <Num k="more.cal.ece.ppe.iso" />, so a score can be read as a probability. With thresholds refit on the rescaled scores, micro-F1 is <Num k="more.cal.iso.f1" /> with <Num k="more.cal.iso.fa" d={1} /> false alarms.
+- **Newer models.** <span class="font-mono">qwen3-vl:32b</span>, scored with yes-probabilities, reached <Num k="more.qwen3vl.f1" ci /> with <Num k="more.qwen3vl.fa" d={1} /> false alarms. The LLMDet detector used alone reached <Num k="more.llmdet.f1" ci /> with <Num k="more.llmdet.fa" d={1} /> false alarms.
+- **Cost.** GROVE&rsquo;s decision step reads about <Num k="more.tokens.grove" as="int" /> tokens per image, against <Num k="more.tokens.gemma" as="int" /> for one single-pass prompt to <span class="font-mono">gemma4:31b</span>, because the photo is read again with each question.
+- **Errors.** In a stratified sample of 154 final-set errors, the most common types were conditions outside the dataset&rsquo;s rule and clear misses. Without the first, micro-F1 would be about <Num k="more.errors.f1_without_rule" />; without the second, about <Num k="more.errors.f1_without_miss" />.
+- **Boxes.** Given every labeled violation instead of only GROVE&rsquo;s reports, the detector&rsquo;s box F1 rose from <Num k="more.box.grove" /> to <Num k="more.box.all_labeled" />, so most missing boxes come from missed violations rather than from the detector.
+
 </Section>
 
 <Section id="gallery" title="A closer look at the evidence" wide>
@@ -108,7 +122,7 @@ On all final images GROVE made <Num k="errors.grove.false_alarm" as="int" /> fal
 - **Balanced image sets.** Half of the calibration and final images contain a violation, far more than in practice. Standardized to the natural violation rate (<Num k="final.reference_rate" d={3} />), precision is <Num k="final.grove.std_precision" /> for GROVE against <Num k="final.gemma.std_precision" /> for <span class="font-mono">gemma4:31b</span>: at that rate most alerts of either system would be false.
 - **Narrower rules in ConstructionSite10k.** Its labels follow its own rules: high-visibility vests are required only at night, and falls count only from heights or depths of <Num k="dataset.height_rule_m" as="text" /> m or more. GROVE&rsquo;s questions are broader, so some of its alerts are &ldquo;wrong&rdquo; only under these rules.
 - **No Electrical labels** outside the development images, so Electrical is not tested on new images.
-- **Calibration needs labeled images from the target site.** Thresholds carried over from the development images gave micro-F1 <Num k="final.first_freeze_grove.micro_f1" /> on the final images<PostHoc />; the refit thresholds needed <Num k="cal.n_images" as="int" /> labeled calibration images.
+- **Calibration needs labeled images from the target site.** Thresholds carried over from the development images gave micro-F1 <Num k="final.first_freeze_grove.micro_f1" /> on the final images<PostHoc />; the refit thresholds needed <Num k="cal.n_images" as="int" /> labeled calibration images; on Pictor-v3, 25 labeled photographs were enough once the question matched the label.
 - **Speed.** The decision step takes about <Num k="speed.decision_seconds" d={1} /> s per image on one workstation, against <Num k="speed.single_pass_seconds" d={1} /> s for the single-pass model.
 
 </Section>

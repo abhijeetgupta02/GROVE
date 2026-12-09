@@ -1,0 +1,9 @@
+{
+  "job": "C2",
+  "model": "iSEE-Laboratory/llmdet_tiny",
+  "calibration_thresholds": [
+    0.76,
+    0.34
+  ],
+  "calibration_hash": "fb9f0ce8a306ecff89500d66f92ec26acab5ea4f193789281ed7f4c4c63338e6"
+}

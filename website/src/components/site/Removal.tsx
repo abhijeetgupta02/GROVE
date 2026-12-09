@@ -53,7 +53,7 @@ export default function Removal() {
       deps={[]}
       caption={
         <>
-          Development: GROVE micro-F1 {fixed(val("dev.removal.grove.micro_f1"), 3)} with held-out thresholds. Final: GROVE {fixed(val("final.grove.micro_f1"), 3)}; each variant uses the thresholds frozen for it before the final images were scored. Lines: 95% intervals (paired bootstrap).
+          Development: GROVE micro-F1 {fixed(val("dev.removal.grove.micro_f1"), 3)} with held-out thresholds. Final: GROVE {fixed(val("final.grove.micro_f1"), 3)}; each variant uses the thresholds fixed for it before the final images were scored. Lines: 95% intervals (paired bootstrap).
         </>
       }
       table={

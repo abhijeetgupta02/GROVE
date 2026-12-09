@@ -1,0 +1,24 @@
+{
+  "label": "post hoc (second revision round, Mac)",
+  "cells": {
+    "PPE_Violation / miss": 60,
+    "Fall_Hazard / miss": 38,
+    "PPE_Violation / false alarm": 80,
+    "Fall_Hazard / false alarm": 36
+  },
+  "n_sampled": 154,
+  "excluded_B4": 100,
+  "taxonomy": {
+    "L1": "Label rule: the condition is visible but outside the dataset rule (for example, no vest in daylight, fall height under 3 m)",
+    "L2": "Label error: the dataset label is wrong (missed or false violation)",
+    "M1": "Model saw something that is not there (no such condition in the photo)",
+    "M2": "Model misread a visible object (for example, clothing colour, a harness, a guardrail)",
+    "M3": "Model missed a clearly visible violation",
+    "V1": "Small or distant worker or object",
+    "V2": "Occlusion or crowding",
+    "V3": "Night, glare or low light",
+    "U": "Cannot judge from the photo"
+  },
+  "seed": 20260424,
+  "note": "Images are private (MOCS licence); the coding sheet lists identifiers only."
+}

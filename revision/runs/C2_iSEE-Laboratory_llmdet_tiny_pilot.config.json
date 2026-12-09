@@ -1,0 +1,112 @@
+{
+  "config_hash": "b198ce4cef30c7fd2c457f27bd7f8a6d19862c7564e87036f806120b9c76c616",
+  "config": {
+    "version": 1,
+    "job": "C2",
+    "model": "iSEE-Laboratory/llmdet_tiny",
+    "part": "pilot",
+    "model_digest": "d05199165a19320a9236396e20fca0a5e065189c",
+    "runtime": "torch 2.6.0 / transformers 4.57.6",
+    "seed": 20260422,
+    "state": "Photograph of a construction or industrial site. Judge only visible physical conditions. Safety equipment (guardrails, harnesses, hard hats, vests, barriers) and normal tools in safe use are NOT violations.",
+    "questions": [
+      [
+        "Fall_Hazard",
+        "Is a worker exposed to falling into an unguarded trench/opening or from an elevated edge, roof, ladder, or scaffold that lacks guardrails or a tied-off harness?"
+      ],
+      [
+        "PPE_Violation",
+        "Is a visible construction worker missing a required hard hat, high-visibility vest, eye protection, or task-specific protective gear (excluding fall harnesses)?"
+      ]
+    ],
+    "single_pass": "Inspect this construction site image for visible safety violations.\nJudge only visible physical conditions. Safety equipment (guardrails, harnesses, hard hats, vests, barriers) and normal tools in safe use are NOT violations.\nImage size: {W} x {H} pixels.\n\nAnswer for each category:\nFall_Hazard: Is a worker exposed to falling into an unguarded trench/opening or from an elevated edge, roof, ladder, or scaffold that lacks guardrails or a tied-off harness?\nElectrocution_Hazard: Is there an unprotected electrical hazard, such as damaged or exposed live wiring, makeshift power hookups, or work dangerously close to overhead power lines?\nPPE_Violation: Is a visible construction worker missing a required hard hat, high-visibility vest, eye protection, or task-specific protective gear (excluding fall harnesses)?\n\nFor each category give:\npresent: true only if the violation is clearly visible, otherwise false.\nevidence: one short clause describing what you see.\nbbox: [x1, y1, x2, y2] integer pixel coordinates of the violation, or [] if absent.\n\nReturn JSON only.",
+    "sp_options": {
+      "temperature": 0,
+      "num_ctx": 32768,
+      "num_predict": 1024,
+      "seed": 20260422
+    },
+    "sp_schema": {
+      "type": "object",
+      "required": [
+        "Fall_Hazard",
+        "Electrocution_Hazard",
+        "PPE_Violation"
+      ],
+      "properties": {
+        "Fall_Hazard": {
+          "$ref": "#/$defs/c"
+        },
+        "Electrocution_Hazard": {
+          "$ref": "#/$defs/c"
+        },
+        "PPE_Violation": {
+          "$ref": "#/$defs/c"
+        }
+      },
+      "$defs": {
+        "c": {
+          "type": "object",
+          "required": [
+            "present",
+            "evidence",
+            "bbox"
+          ],
+          "properties": {
+            "present": {
+              "type": "boolean"
+            },
+            "evidence": {
+              "type": "string"
+            },
+            "bbox": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      }
+    },
+    "sp_ladder": [
+      1024,
+      2048,
+      4096
+    ],
+    "token_options": {
+      "temperature": 0,
+      "num_predict": 1,
+      "seed": 20260422
+    },
+    "token_suffix": "Answer yes or no.",
+    "top_logprobs": 20,
+    "on_invalid": "no category decision; report completion",
+    "phrases": {
+      "Fall_Hazard": {
+        "f_fall_edge": "worker on elevated edge",
+        "f_fall_opening": "open trench or floor opening"
+      },
+      "PPE_Violation": {
+        "f_ppe_nohat": "worker without hard hat",
+        "f_ppe_novest": "worker without safety vest",
+        "f_ppe_noeye_glove": "worker using power tool"
+      }
+    },
+    "examples": [],
+    "coord_prompt": null,
+    "encoding": "Pillow 13 quality 95; verified against archived SHA-256",
+    "ids": [
+      "0013947",
+      "0014007",
+      "0005949",
+      "0013105",
+      "0011972",
+      "0012203",
+      "0010522",
+      "0007339",
+      "0008386",
+      "0011839"
+    ]
+  }
+}

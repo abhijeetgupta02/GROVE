@@ -1,0 +1,19 @@
+{
+  "label": "post hoc (revision, Mac), second round",
+  "runtime": "torch 2.6.0 / transformers 4.57.6",
+  "image": "0013857",
+  "systems": {
+    "IDEA-Research/grounding-dino-tiny": {
+      "parameters": 172249090,
+      "GFLOPs_per_phrase": 765.06473984
+    },
+    "google/owlv2-base-patch16-ensemble": {
+      "parameters": 154966792,
+      "GFLOPs_per_phrase": 1115.045065728
+    },
+    "iSEE-Laboratory/llmdet_tiny": {
+      "parameters": 172912157,
+      "GFLOPs_per_phrase": 765.06473984
+    }
+  }
+}

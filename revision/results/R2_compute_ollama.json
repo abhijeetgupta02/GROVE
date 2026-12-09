@@ -1,0 +1,556 @@
+{
+  "label": "post hoc (revision, Mac), second round",
+  "note": "Apple MacBook Pro, 64 GB, Ollama 0.40.18, models warm; approximate FLOPs = 2 x parameters x processed tokens (language model only).",
+  "systems": {
+    "GROVE decision step (d3:27b, 16 questions)": {
+      "model": "d3:27b",
+      "images": 12,
+      "calls_per_image": 1.0,
+      "input_tokens": 16254.333333333334,
+      "output_tokens": 0.0,
+      "seconds_mean": 86.49725505899976,
+      "seconds_median": 98.48559787550039,
+      "parameters": 26086289792,
+      "approx_TFLOPs": 848.0304994181973,
+      "loaded_size_GB": [
+        28.609814
+      ],
+      "loaded_vram_GB": [
+        28.609814
+      ],
+      "records": "not kept (first measurement run, summary from log)"
+    },
+    "Main questions (d3:27b, 4 questions)": {
+      "model": "d3:27b",
+      "images": 12,
+      "calls_per_image": 1.0,
+      "input_tokens": 4090.3333333333335,
+      "output_tokens": 0.0,
+      "seconds_mean": 21.699842173666184,
+      "seconds_median": 24.57483591699929,
+      "parameters": 26086289792,
+      "approx_TFLOPs": 213.40324135842135,
+      "loaded_size_GB": [
+        28.609814
+      ],
+      "loaded_vram_GB": [
+        28.609814
+      ],
+      "records": "not kept (first measurement run, summary from log)"
+    },
+    "gemma4:31b single-pass": {
+      "model": "gemma4:31b",
+      "images": 12,
+      "calls_per_image": 1.0,
+      "input_tokens": 746.3333333333334,
+      "output_tokens": 97.33333333333333,
+      "seconds_mean": 6.916299961750458,
+      "seconds_median": 6.853954228998191,
+      "parameters": 31742607472,
+      "approx_TFLOPs": 53.560359674421335,
+      "loaded_size_GB": [
+        24.750710644
+      ],
+      "loaded_vram_GB": [
+        24.750710644
+      ],
+      "records": "not kept (first measurement run, summary from log)"
+    },
+    "gemma4:31b three examples": {
+      "model": "gemma4:31b",
+      "images": 12,
+      "calls_per_image": 1.0,
+      "input_tokens": 3163.3333333333335,
+      "output_tokens": 73.83333333333333,
+      "seconds_mean": 7.990492656249747,
+      "seconds_median": 6.477387749997433,
+      "parameters": 31742607472,
+      "approx_TFLOPs": 205.51222164288535,
+      "loaded_size_GB": [
+        42.511294324
+      ],
+      "loaded_vram_GB": [
+        42.511294324
+      ],
+      "records": "not kept (first measurement run, summary from log)"
+    },
+    "gemma4:31b probabilities, 2 questions": {
+      "model": "gemma4:31b",
+      "images": 12,
+      "calls_per_image": 2.0,
+      "input_tokens": 1169.1666666666667,
+      "output_tokens": 2.0,
+      "seconds_mean": 4.283939044998988,
+      "seconds_median": 4.579701854501764,
+      "parameters": 31742607472,
+      "approx_TFLOPs": 74.35176756858134,
+      "loaded_size_GB": [
+        44.163784564
+      ],
+      "loaded_vram_GB": [
+        44.163784564
+      ],
+      "records": "not kept (first measurement run, summary from log)"
+    },
+    "qwen3.5:27b single-pass": {
+      "model": "qwen3.5:27b",
+      "images": 12,
+      "calls_per_image": 1.0,
+      "input_tokens": 1124.5833333333333,
+      "output_tokens": 159.58333333333334,
+      "seconds_mean": 12.755798329749572,
+      "seconds_median": 13.273432478999894,
+      "parameters": 27356382592,
+      "approx_TFLOPs": 70.26030929045332,
+      "loaded_size_GB": [
+        24.934813696
+      ],
+      "loaded_vram_GB": [
+        24.934813696
+      ],
+      "records": [
+        {
+          "image": "0011738",
+          "status": "valid",
+          "calls": 1,
+          "input_tokens": 1326,
+          "output_tokens": 165,
+          "seconds": 14.005954041000223
+        },
+        {
+          "image": "0006925",
+          "status": "valid",
+          "calls": 1,
+          "input_tokens": 933,
+          "output_tokens": 140,
+          "seconds": 10.93524420799804
+        },
+        {
+          "image": "0011152",
+          "status": "valid",
+          "calls": 1,
+          "input_tokens": 1326,
+          "output_tokens": 157,
+          "seconds": 13.562928166997153
+        },
+        {
+          "image": "0012843",
+          "status": "valid",
+          "calls": 1,
+          "input_tokens": 1326,
+          "output_tokens": 152,
+          "seconds": 13.31375954199757
+        },
+        {
+          "image": "0011740",
+          "status": "valid",
+          "calls": 1,
+          "input_tokens": 1060,
+          "output_tokens": 137,
+          "seconds": 11.613188333001744
+        },
+        {
+          "image": "0005973",
+          "status": "valid",
+          "calls": 1,
+          "input_tokens": 635,
+          "output_tokens": 172,
+          "seconds": 10.982152374999714
+        },
+        {
+          "image": "0012942",
+          "status": "valid",
+          "calls": 1,
+          "input_tokens": 1326,
+          "output_tokens": 143,
+          "seconds": 12.91307233399857
+        },
+        {
+          "image": "0009034",
+          "status": "valid",
+          "calls": 1,
+          "input_tokens": 1326,
+          "output_tokens": 168,
+          "seconds": 14.148917874998006
+        },
+        {
+          "image": "0012818",
+          "status": "valid",
+          "calls": 1,
+          "input_tokens": 1212,
+          "output_tokens": 163,
+          "seconds": 13.233105416002218
+        },
+        {
+          "image": "0005736",
+          "status": "valid",
+          "calls": 1,
+          "input_tokens": 639,
+          "output_tokens": 168,
+          "seconds": 10.786149500003376
+        },
+        {
+          "image": "0006680",
+          "status": "valid",
+          "calls": 1,
+          "input_tokens": 1326,
+          "output_tokens": 166,
+          "seconds": 13.988563708000584
+        },
+        {
+          "image": "0010111",
+          "status": "valid",
+          "calls": 1,
+          "input_tokens": 1060,
+          "output_tokens": 184,
+          "seconds": 13.586544457997661
+        }
+      ]
+    },
+    "gemma4:31b probabilities, 16 questions": {
+      "model": "gemma4:31b",
+      "images": 12,
+      "calls_per_image": 16.0,
+      "input_tokens": 9232.333333333334,
+      "output_tokens": 16.0,
+      "seconds_mean": 13.263191034666306,
+      "seconds_median": 13.15287908299797,
+      "parameters": 31742607472,
+      "approx_TFLOPs": 587.1324295404268,
+      "loaded_size_GB": [
+        96.214146932
+      ],
+      "loaded_vram_GB": [
+        96.214146932
+      ],
+      "records": [
+        {
+          "image": "0011738",
+          "status": "valid",
+          "calls": 16,
+          "input_tokens": 10023,
+          "output_tokens": 16,
+          "seconds": 12.712245750000875
+        },
+        {
+          "image": "0006925",
+          "status": "valid",
+          "calls": 16,
+          "input_tokens": 9783,
+          "output_tokens": 16,
+          "seconds": 13.058363790994918
+        },
+        {
+          "image": "0011152",
+          "status": "valid",
+          "calls": 16,
+          "input_tokens": 10023,
+          "output_tokens": 16,
+          "seconds": 13.84544187499705
+        },
+        {
+          "image": "0012843",
+          "status": "valid",
+          "calls": 16,
+          "input_tokens": 10023,
+          "output_tokens": 16,
+          "seconds": 13.461586042001727
+        },
+        {
+          "image": "0011740",
+          "status": "valid",
+          "calls": 16,
+          "input_tokens": 9815,
+          "output_tokens": 16,
+          "seconds": 13.247394375001022
+        },
+        {
+          "image": "0005973",
+          "status": "valid",
+          "calls": 16,
+          "input_tokens": 5639,
+          "output_tokens": 16,
+          "seconds": 10.122683207999216
+        },
+        {
+          "image": "0012942",
+          "status": "valid",
+          "calls": 16,
+          "input_tokens": 10023,
+          "output_tokens": 16,
+          "seconds": 13.476883334005834
+        },
+        {
+          "image": "0009034",
+          "status": "valid",
+          "calls": 16,
+          "input_tokens": 10023,
+          "output_tokens": 16,
+          "seconds": 13.041314417001558
+        },
+        {
+          "image": "0012818",
+          "status": "valid",
+          "calls": 16,
+          "input_tokens": 9895,
+          "output_tokens": 16,
+          "seconds": 12.666632417000073
+        },
+        {
+          "image": "0005736",
+          "status": "valid",
+          "calls": 16,
+          "input_tokens": 5703,
+          "output_tokens": 16,
+          "seconds": 10.585750582999026
+        },
+        {
+          "image": "0006680",
+          "status": "valid",
+          "calls": 16,
+          "input_tokens": 10023,
+          "output_tokens": 16,
+          "seconds": 16.51903895799478
+        },
+        {
+          "image": "0010111",
+          "status": "valid",
+          "calls": 16,
+          "input_tokens": 9815,
+          "output_tokens": 16,
+          "seconds": 16.420957665999595
+        }
+      ]
+    },
+    "qwen3.5:27b probabilities, 2 questions": {
+      "model": "qwen3.5:27b",
+      "images": 12,
+      "calls_per_image": 2.0,
+      "input_tokens": 1918.6666666666667,
+      "output_tokens": 2.0,
+      "seconds_mean": 9.267933364583465,
+      "seconds_median": 10.688963228996727,
+      "parameters": 27356382592,
+      "approx_TFLOPs": 105.08498433006935,
+      "loaded_size_GB": [
+        29.954838528
+      ],
+      "loaded_vram_GB": [
+        29.954838528
+      ],
+      "records": [
+        {
+          "image": "0011738",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 2321,
+          "output_tokens": 2,
+          "seconds": 11.11887787500018
+        },
+        {
+          "image": "0006925",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 1537,
+          "output_tokens": 2,
+          "seconds": 7.0122876669993275
+        },
+        {
+          "image": "0011152",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 2321,
+          "output_tokens": 2,
+          "seconds": 11.282811583005241
+        },
+        {
+          "image": "0012843",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 2321,
+          "output_tokens": 2,
+          "seconds": 11.512567083002068
+        },
+        {
+          "image": "0011740",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 1789,
+          "output_tokens": 2,
+          "seconds": 8.192610291000165
+        },
+        {
+          "image": "0005973",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 941,
+          "output_tokens": 2,
+          "seconds": 4.5932069170012255
+        },
+        {
+          "image": "0012942",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 2321,
+          "output_tokens": 2,
+          "seconds": 11.459921666995797
+        },
+        {
+          "image": "0009034",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 2321,
+          "output_tokens": 2,
+          "seconds": 11.499054541003716
+        },
+        {
+          "image": "0012818",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 2093,
+          "output_tokens": 2,
+          "seconds": 10.259048582993273
+        },
+        {
+          "image": "0005736",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 949,
+          "output_tokens": 2,
+          "seconds": 4.618720500002382
+        },
+        {
+          "image": "0006680",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 2321,
+          "output_tokens": 2,
+          "seconds": 11.481278583996755
+        },
+        {
+          "image": "0010111",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 1789,
+          "output_tokens": 2,
+          "seconds": 8.184815084001457
+        }
+      ]
+    },
+    "qwen3-vl:32b probabilities, 2 questions": {
+      "model": "qwen3-vl:32b",
+      "images": 12,
+      "calls_per_image": 2.0,
+      "input_tokens": 2289.6666666666665,
+      "output_tokens": 2.0,
+      "seconds_mean": 8.447940920000596,
+      "seconds_median": 8.430707979001454,
+      "parameters": 33357390064,
+      "approx_TFLOPs": 152.88803779333332,
+      "loaded_size_GB": [
+        29.085505945
+      ],
+      "loaded_vram_GB": [
+        29.085505945
+      ],
+      "records": [
+        {
+          "image": "0011738",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 2307,
+          "output_tokens": 2,
+          "seconds": 8.09998479099886
+        },
+        {
+          "image": "0006925",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 2279,
+          "output_tokens": 2,
+          "seconds": 7.942759875004413
+        },
+        {
+          "image": "0011152",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 2307,
+          "output_tokens": 2,
+          "seconds": 8.107804790997761
+        },
+        {
+          "image": "0012843",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 2307,
+          "output_tokens": 2,
+          "seconds": 8.249600166003802
+        },
+        {
+          "image": "0011740",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 2243,
+          "output_tokens": 2,
+          "seconds": 8.244471375001012
+        },
+        {
+          "image": "0005973",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 2251,
+          "output_tokens": 2,
+          "seconds": 8.444270457999664
+        },
+        {
+          "image": "0012942",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 2307,
+          "output_tokens": 2,
+          "seconds": 8.873466042001382
+        },
+        {
+          "image": "0009034",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 2307,
+          "output_tokens": 2,
+          "seconds": 8.764993709002738
+        },
+        {
+          "image": "0012818",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 2339,
+          "output_tokens": 2,
+          "seconds": 8.857407791998412
+        },
+        {
+          "image": "0005736",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 2279,
+          "output_tokens": 2,
+          "seconds": 8.617839457998343
+        },
+        {
+          "image": "0006680",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 2307,
+          "output_tokens": 2,
+          "seconds": 8.75554708299751
+        },
+        {
+          "image": "0010111",
+          "status": "valid",
+          "calls": 2,
+          "input_tokens": 2243,
+          "output_tokens": 2,
+          "seconds": 8.417145500003244
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "label": "post hoc (second revision round, Mac); stratified sample coded by the first author",
+  "taxonomy": {
+    "L1": "Label rule: the condition is visible but outside the dataset rule (for example, no vest in daylight, fall height under 3 m)",
+    "L2": "Label error: the dataset label is wrong (missed or false violation)",
+    "M1": "Model saw something that is not there (no such condition in the photo)",
+    "M2": "Model misread a visible object (for example, clothing colour, a harness, a guardrail)",
+    "M3": "Model missed a clearly visible violation",
+    "V1": "Small or distant worker or object",
+    "V2": "Occlusion or crowding",
+    "V3": "Night, glare or low light",
+    "U": "Cannot judge from the photo"
+  },
+  "cells": {
+    "Fall_Hazard / false alarm": {
+      "errors": 54,
+      "sampled": 36,
+      "share": {
+        "L1": 0.3055555555555556,
+        "L2": 0.1111111111111111,
+        "M1": 0.0,
+        "M2": 0.05555555555555555,
+        "M3": 0.0,
+        "U": 0.5277777777777778
+      },
+      "interval": {
+        "L1": [
+          0.16666666666666666,
+          0.4444444444444444
+        ],
+        "L2": [
+          0.027777777777777776,
+          0.2222222222222222
+        ],
+        "M1": [
+          0.0,
+          0.0
+        ],
+        "M2": [
+          0.0,
+          0.1388888888888889
+        ],
+        "M3": [
+          0.0,
+          0.0
+        ],
+        "U": [
+          0.3611111111111111,
+          0.6944444444444444
+        ]
+      },
+      "condition": {
+        "V1": 0.08333333333333333,
+        "V2": 0.25,
+        "V3": 0.08333333333333333,
+        "": 0.5833333333333334
+      }
+    },
+    "Fall_Hazard / miss": {
+      "errors": 53,
+      "sampled": 38,
+      "share": {
+        "L1": 0.0,
+        "L2": 0.0,
+        "M1": 0.0,
+        "M2": 0.0,
+        "M3": 0.7631578947368417,
+        "U": 0.23684210526315766
+      },
+      "interval": {
+        "L1": [
+          0.0,
+          0.0
+        ],
+        "L2": [
+          0.0,
+          0.0
+        ],
+        "M1": [
+          0.0,
+          0.0
+        ],
+        "M2": [
+          0.0,
+          0.0
+        ],
+        "M3": [
+          0.6315789473684205,
+          0.894736842105263
+        ],
+        "U": [
+          0.10526315789473674,
+          0.3684210526315786
+        ]
+      },
+      "condition": {
+        "V1": 0.28947368421052605,
+        "V2": 0.07894736842105256,
+        "V3": 0.07894736842105256,
+        "": 0.5526315789473679
+      }
+    },
+    "PPE_Violation / false alarm": {
+      "errors": 122,
+      "sampled": 40,
+      "share": {
+        "L1": 0.925,
+        "L2": 0.0,
+        "M1": 0.0,
+        "M2": 0.0,
+        "M3": 0.0,
+        "U": 0.07500000000000004
+      },
+      "interval": {
+        "L1": [
+          0.8250000000000001,
+          1.0
+        ],
+        "L2": [
+          0.0,
+          0.0
+        ],
+        "M1": [
+          0.0,
+          0.0
+        ],
+        "M2": [
+          0.0,
+          0.0
+        ],
+        "M3": [
+          0.0,
+          0.0
+        ],
+        "U": [
+          0.0,
+          0.1750000000000001
+        ]
+      },
+      "condition": {
+        "V1": 0.25000000000000017,
+        "V2": 0.12500000000000008,
+        "V3": 0.07500000000000004,
+        "": 0.5500000000000002
+      }
+    },
+    "PPE_Violation / miss": {
+      "errors": 85,
+      "sampled": 40,
+      "share": {
+        "L1": 0.0,
+        "L2": 0.0221453287197232,
+        "M1": 0.0,
+        "M2": 0.0,
+        "M3": 0.7857981044080038,
+        "U": 0.19205656687227338
+      },
+      "interval": {
+        "L1": [
+          0.0,
+          0.0
+        ],
+        "L2": [
+          0.0,
+          0.0664359861591696
+        ],
+        "M1": [
+          0.0,
+          0.0
+        ],
+        "M2": [
+          0.0,
+          0.0
+        ],
+        "M3": [
+          0.6552128779900709,
+          0.8966488641492408
+        ],
+        "U": [
+          0.0885813148788928,
+          0.3226417932902064
+        ]
+      },
+      "condition": {
+        "V1": 0.5372348427862196,
+        "V2": 0.027109974424552454,
+        "V3": 0.3100346020761249,
+        "": 0.12562058071310378
+      }
+    },
+    "all errors": {
+      "errors": 314,
+      "sampled": 154,
+      "share": {
+        "L1": 0.4132587859424921,
+        "L2": 0.02518323623379066,
+        "M1": 0.0,
+        "M2": 0.00958466453674122,
+        "M3": 0.3401822664568567,
+        "U": 0.2117910468301198
+      },
+      "interval": {
+        "L1": [
+          0.36980830670926523,
+          0.45191693290734847
+        ],
+        "L2": [
+          0.00479233226837061,
+          0.04914489757564371
+        ],
+        "M1": [
+          0.0,
+          0.0
+        ],
+        "M2": [
+          0.0,
+          0.02396166134185305
+        ],
+        "M3": [
+          0.2989988074539078,
+          0.3787028169117057
+        ],
+        "U": [
+          0.15718620781524106,
+          0.2689568533125303
+        ]
+      },
+      "condition": {
+        "V1": 0.3058070070791566,
+        "V2": 0.11233102550792881,
+        "V3": 0.1409207806209756,
+        "": 0.4409411867919396
+      }
+    }
+  },
+  "F1": 0.7020872865275142,
+  "TP": 370,
+  "FP": 176,
+  "FN": 138,
+  "per_mode": {
+    "L1": {
+      "estimated_false_alarms": 129.34999999999994,
+      "estimated_misses": 0,
+      "F1_without_mode": 0.8003028172822149
+    },
+    "L2": {
+      "estimated_false_alarms": 6.0,
+      "estimated_misses": 1.8823529411764706,
+      "F1_without_mode": 0.7084267144778126
+    },
+    "M1": {
+      "estimated_false_alarms": 0,
+      "estimated_misses": 0,
+      "F1_without_mode": 0.7020872865275142
+    },
+    "M2": {
+      "estimated_false_alarms": 3.0,
+      "estimated_misses": 0,
+      "F1_without_mode": 0.7040913415794482
+    },
+    "M3": {
+      "estimated_false_alarms": 0,
+      "estimated_misses": 106.47704940099607,
+      "F1_without_mode": 0.8211744465725357
+    },
+    "U": {
+      "estimated_false_alarms": 37.65,
+      "estimated_misses": 28.640597657827435,
+      "F1_without_mode": 0.7629553769216947
+    }
+  },
+  "F1_without_label_modes": 0.8079723689297432,
+  "note": "Shares are weighted to all final-set errors of each category, error type and lighting stratum. Intervals: stratified bootstrap, 4,000 draws."
+}

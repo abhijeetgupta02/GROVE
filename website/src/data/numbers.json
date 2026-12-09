@@ -4444,6 +4444,407 @@
    ],
    "post_hoc": false,
    "value": "grid 0.02-0.98 step 0.02, best single threshold then 2 rounds per category, micro-F1"
+  },
+  "more.pictor.n_test": {
+   "unit": "images",
+   "source": "revision/results/R2_pictor.json",
+   "key_path": [
+    "test_images"
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 374
+  },
+  "more.pictor.n_all": {
+   "unit": "images",
+   "source": "revision/results/R2_pictor.json",
+   "key_path": [
+    "images"
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 774
+  },
+  "more.pictor.fact.cs10k": {
+   "unit": "F1",
+   "source": "revision/results/R2_pictor.json",
+   "key_path": [
+    "labels",
+    "missing hard hat",
+    "d3:27b hard-hat fact question",
+    "ConstructionSite10k calibration threshold",
+    "F1"
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 0.7794871794871795,
+   "interval_key_path": [
+    "labels",
+    "missing hard hat",
+    "d3:27b hard-hat fact question",
+    "ConstructionSite10k calibration threshold",
+    "F1_95"
+   ],
+   "interval": [
+    0.7310604003481288,
+    0.8229495522407702
+   ]
+  },
+  "more.pictor.fact.dev": {
+   "unit": "F1",
+   "source": "revision/results/R2_pictor.json",
+   "key_path": [
+    "labels",
+    "missing hard hat",
+    "d3:27b hard-hat fact question",
+    "development threshold",
+    "F1"
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 0.8918918918918919,
+   "interval_key_path": [
+    "labels",
+    "missing hard hat",
+    "d3:27b hard-hat fact question",
+    "development threshold",
+    "F1_95"
+   ],
+   "interval": [
+    0.8604093623628144,
+    0.9192825112107623
+   ]
+  },
+  "more.pictor.fact.p400": {
+   "unit": "F1",
+   "source": "revision/results/R2_pictor.json",
+   "key_path": [
+    "labels",
+    "missing hard hat",
+    "d3:27b hard-hat fact question",
+    "Pictor threshold, 400 labeled images",
+    "F1"
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 0.9090909090909091,
+   "interval_key_path": [
+    "labels",
+    "missing hard hat",
+    "d3:27b hard-hat fact question",
+    "Pictor threshold, 400 labeled images",
+    "F1_95"
+   ],
+   "interval": [
+    0.8805267284604168,
+    0.9347870272180984
+   ]
+  },
+  "more.pictor.fact.p25": {
+   "unit": "mean F1 over 200 draws",
+   "source": "revision/results/R2_pictor.json",
+   "key_path": [
+    "labels",
+    "missing hard hat",
+    "d3:27b hard-hat fact question",
+    "learning curve",
+    "25",
+    "F1_mean"
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 0.886511556867074
+  },
+  "more.weights.n": {
+   "unit": "settings",
+   "source": "revision/results/R2_weights.json",
+   "key_path": [
+    "summary",
+    "grid_size"
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 63
+  },
+  "more.weights.f1_lo": {
+   "unit": "F1",
+   "source": "revision/results/R2_weights.json",
+   "key_path": [
+    "summary",
+    "final_F1_range",
+    0
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 0.6661059714045416
+  },
+  "more.weights.f1_hi": {
+   "unit": "F1",
+   "source": "revision/results/R2_weights.json",
+   "key_path": [
+    "summary",
+    "final_F1_range",
+    1
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 0.7213420316868593
+  },
+  "more.weights.learned.f1": {
+   "unit": "F1",
+   "source": "revision/results/R2_weights.json",
+   "key_path": [
+    "summary",
+    "learned",
+    "metrics",
+    "F1",
+    0
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 0.7087857847976308
+  },
+  "more.weights.learned.fa": {
+   "unit": "false alarms per 100 hazard-free images",
+   "source": "revision/results/R2_weights.json",
+   "key_path": [
+    "summary",
+    "learned",
+    "metrics",
+    "False alarms",
+    0
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 19.0
+  },
+  "more.cal.ece.fall.raw": {
+   "unit": "expected calibration error",
+   "source": "revision/results/R2_calibration.json",
+   "key_path": [
+    "systems",
+    "GROVE (Eqs. 1-2)",
+    "Fall_Hazard",
+    "raw",
+    "final",
+    "ECE"
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 0.3388286064011554
+  },
+  "more.cal.ece.ppe.raw": {
+   "unit": "expected calibration error",
+   "source": "revision/results/R2_calibration.json",
+   "key_path": [
+    "systems",
+    "GROVE (Eqs. 1-2)",
+    "PPE_Violation",
+    "raw",
+    "final",
+    "ECE"
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 0.22584479046984485
+  },
+  "more.cal.ece.fall.iso": {
+   "unit": "expected calibration error",
+   "source": "revision/results/R2_calibration.json",
+   "key_path": [
+    "systems",
+    "GROVE (Eqs. 1-2)",
+    "Fall_Hazard",
+    "isotonic",
+    "final",
+    "ECE"
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 0.018050735966593505
+  },
+  "more.cal.ece.ppe.iso": {
+   "unit": "expected calibration error",
+   "source": "revision/results/R2_calibration.json",
+   "key_path": [
+    "systems",
+    "GROVE (Eqs. 1-2)",
+    "PPE_Violation",
+    "isotonic",
+    "final",
+    "ECE"
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 0.03484905820508852
+  },
+  "more.cal.iso.f1": {
+   "unit": "F1",
+   "source": "revision/results/R2_calibration.json",
+   "key_path": [
+    "systems",
+    "GROVE (Eqs. 1-2)",
+    "operating_point",
+    "isotonic",
+    "metrics",
+    "F1",
+    0
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 0.6976744186046512
+  },
+  "more.cal.iso.fa": {
+   "unit": "false alarms per 100 hazard-free images",
+   "source": "revision/results/R2_calibration.json",
+   "key_path": [
+    "systems",
+    "GROVE (Eqs. 1-2)",
+    "operating_point",
+    "isotonic",
+    "metrics",
+    "False alarms",
+    0
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 20.8
+  },
+  "more.qwen3vl.f1": {
+   "unit": "F1",
+   "source": "revision/results/C1_qwen3-vl_32b.json",
+   "key_path": [
+    "metrics",
+    "F1",
+    0
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 0.6759581881533101,
+   "interval_key_path": [
+    "metrics",
+    "F1"
+   ],
+   "interval": [
+    0.6450388510563995,
+    0.7066798522729331
+   ]
+  },
+  "more.qwen3vl.fa": {
+   "unit": "false alarms per 100 hazard-free images",
+   "source": "revision/results/C1_qwen3-vl_32b.json",
+   "key_path": [
+    "metrics",
+    "False alarms",
+    0
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 32.2
+  },
+  "more.llmdet.f1": {
+   "unit": "F1",
+   "source": "revision/results/C2_iSEE-Laboratory_llmdet_tiny.json",
+   "key_path": [
+    "metrics",
+    "F1",
+    0
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 0.548993288590604,
+   "interval_key_path": [
+    "metrics",
+    "F1"
+   ],
+   "interval": [
+    0.5177253879872052,
+    0.5806030855539972
+   ]
+  },
+  "more.llmdet.fa": {
+   "unit": "false alarms per 100 hazard-free images",
+   "source": "revision/results/C2_iSEE-Laboratory_llmdet_tiny.json",
+   "key_path": [
+    "metrics",
+    "False alarms",
+    0
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 97.6
+  },
+  "more.tokens.grove": {
+   "unit": "input tokens per image",
+   "source": "revision/results/R2_compute_ollama.json",
+   "key_path": [
+    "systems",
+    "GROVE decision step (d3:27b, 16 questions)",
+    "input_tokens"
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 16254.333333333334
+  },
+  "more.tokens.gemma": {
+   "unit": "input tokens per image",
+   "source": "revision/results/R2_compute_ollama.json",
+   "key_path": [
+    "systems",
+    "gemma4:31b single-pass",
+    "input_tokens"
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 746.3333333333334
+  },
+  "more.errors.f1_without_rule": {
+   "unit": "estimated F1",
+   "source": "revision/results/R2_taxonomy.json",
+   "key_path": [
+    "per_mode",
+    "L1",
+    "F1_without_mode"
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 0.8003028172822149
+  },
+  "more.errors.f1_without_miss": {
+   "unit": "estimated F1",
+   "source": "revision/results/R2_taxonomy.json",
+   "key_path": [
+    "per_mode",
+    "M3",
+    "F1_without_mode"
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 0.8211744465725357
+  },
+  "more.box.grove": {
+   "unit": "box F1 at overlap 0.5",
+   "source": "revision/results/R2_grounding.json",
+   "key_path": [
+    "ablation",
+    "GROVE as submitted (GroundingDINO Swin-T, fallback DETR + OpenCLIP)",
+    "F1_05"
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 0.3333333333333333
+  },
+  "more.box.all_labeled": {
+   "unit": "box F1 at overlap 0.5",
+   "source": "revision/results/R2_grounding.json",
+   "key_path": [
+    "ablation",
+    "grounding-dino-tiny, all labeled violations (identification assumed correct)",
+    "F1_05"
+   ],
+   "post_hoc": true,
+   "in_repo": true,
+   "value": 0.4579172610556348
   }
  }
 }

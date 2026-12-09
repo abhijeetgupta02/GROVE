@@ -1,0 +1,12 @@
+{
+  "job": "C2",
+  "model": "iSEE-Laboratory/llmdet_tiny",
+  "mean_seconds": 11.978899708399968,
+  "n": 10,
+  "valid": 10,
+  "statuses": {
+    "valid": 10
+  },
+  "digest": "d05199165a19320a9236396e20fca0a5e065189c",
+  "runtime": "torch 2.6.0 / transformers 4.57.6"
+}

@@ -1,0 +1,256 @@
+{
+  "label": "post hoc (second revision round, Mac)",
+  "ablation": {
+    "GROVE as submitted (GroundingDINO Swin-T, fallback DETR + OpenCLIP)": {
+      "F1_05": 0.3333333333333333,
+      "precision": 0.43956043956043955,
+      "recall": 0.2684563758389262,
+      "F1_03": 0.3513888888888889,
+      "predicted": 546,
+      "matched": 240
+    },
+    "without the fallback": {
+      "F1_05": 0.340667139815472,
+      "precision": 0.46601941747572817,
+      "recall": 0.2684563758389262,
+      "F1_03": 0.35770049680624555,
+      "predicted": 515,
+      "matched": 240
+    },
+    "up to five boxes per report": {
+      "F1_05": 0.38866396761133604,
+      "precision": 0.4023952095808383,
+      "recall": 0.37583892617449666,
+      "F1_03": 0.406015037593985,
+      "predicted": 835,
+      "matched": 336
+    },
+    "no grounding": {
+      "F1_05": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "F1_03": 0.0,
+      "predicted": 0,
+      "matched": 0
+    },
+    "grounding-dino-tiny, GROVE phrase": {
+      "F1_05": 0.3361111111111111,
+      "precision": 0.4432234432234432,
+      "recall": 0.27069351230425054,
+      "F1_03": 0.35555555555555557,
+      "predicted": 546,
+      "matched": 242
+    },
+    "grounding-dino-tiny, the other phrase of the category": {
+      "F1_05": 0.3236111111111111,
+      "precision": 0.4267399267399267,
+      "recall": 0.2606263982102908,
+      "F1_03": 0.33194444444444443,
+      "predicted": 546,
+      "matched": 233
+    },
+    "grounding-dino-tiny, best phrase per report (upper bound)": {
+      "F1_05": 0.35555555555555557,
+      "precision": 0.46886446886446886,
+      "recall": 0.28635346756152125,
+      "F1_03": 0.375,
+      "predicted": 546,
+      "matched": 256
+    },
+    "grounding-dino-tiny, all labeled violations (identification assumed correct)": {
+      "F1_05": 0.4579172610556348,
+      "precision": 0.6318897637795275,
+      "recall": 0.35906040268456374,
+      "F1_03": 0.4964336661911555,
+      "predicted": 508,
+      "matched": 321
+    },
+    "owlv2-base-patch16-ensemble, GROVE phrase": {
+      "F1_05": 0.02777777777777778,
+      "precision": 0.03663003663003663,
+      "recall": 0.02237136465324385,
+      "F1_03": 0.07777777777777778,
+      "predicted": 546,
+      "matched": 20
+    },
+    "owlv2-base-patch16-ensemble, the other phrase of the category": {
+      "F1_05": 0.006944444444444445,
+      "precision": 0.009157509157509158,
+      "recall": 0.005592841163310962,
+      "F1_03": 0.02916666666666667,
+      "predicted": 546,
+      "matched": 5
+    },
+    "owlv2-base-patch16-ensemble, best phrase per report (upper bound)": {
+      "F1_05": 0.03888888888888889,
+      "precision": 0.05128205128205128,
+      "recall": 0.03131991051454139,
+      "F1_03": 0.11388888888888889,
+      "predicted": 546,
+      "matched": 28
+    },
+    "owlv2-base-patch16-ensemble, all labeled violations (identification assumed correct)": {
+      "F1_05": 0.049928673323823114,
+      "precision": 0.0688976377952756,
+      "recall": 0.039149888143176735,
+      "F1_03": 0.12268188302425106,
+      "predicted": 508,
+      "matched": 35
+    },
+    "llmdet_tiny, GROVE phrase": {
+      "F1_05": 0.34444444444444444,
+      "precision": 0.4542124542124542,
+      "recall": 0.27740492170022374,
+      "F1_03": 0.35,
+      "predicted": 546,
+      "matched": 248
+    },
+    "llmdet_tiny, the other phrase of the category": {
+      "F1_05": 0.3138888888888889,
+      "precision": 0.4139194139194139,
+      "recall": 0.25279642058165547,
+      "F1_03": 0.31666666666666665,
+      "predicted": 546,
+      "matched": 226
+    },
+    "llmdet_tiny, best phrase per report (upper bound)": {
+      "F1_05": 0.36944444444444446,
+      "precision": 0.48717948717948717,
+      "recall": 0.2975391498881432,
+      "F1_03": 0.3777777777777778,
+      "predicted": 546,
+      "matched": 266
+    },
+    "llmdet_tiny, all labeled violations (identification assumed correct)": {
+      "F1_05": 0.4593437945791726,
+      "precision": 0.6338582677165354,
+      "recall": 0.36017897091722595,
+      "F1_03": 0.4821683309557775,
+      "predicted": 508,
+      "matched": 322
+    }
+  },
+  "identification_by_localization": {
+    "Fall_Hazard": {
+      "true report": {
+        "box IoU>=0.5": 8,
+        "box elsewhere": 28,
+        "box IoU 0.3-0.5": 6
+      },
+      "false alarm": {
+        "box elsewhere": 54
+      }
+    },
+    "by source": {
+      "GroundingDINO": [
+        358,
+        157
+      ],
+      "DETR+OpenCLIP": [
+        12,
+        19
+      ]
+    },
+    "PPE_Violation": {
+      "true report": {
+        "box IoU>=0.5": 232,
+        "box elsewhere": 89,
+        "box IoU 0.3-0.5": 7
+      },
+      "false alarm": {
+        "box elsewhere": 122
+      }
+    }
+  },
+  "localization_rate_by_identification": {
+    "PPE_Violation / missed": [
+      61,
+      85
+    ],
+    "Fall_Hazard / reported": [
+      9,
+      42
+    ],
+    "PPE_Violation / reported": [
+      233,
+      328
+    ],
+    "Fall_Hazard / missed": [
+      18,
+      53
+    ]
+  },
+  "detector_confidence_AUC_true_vs_false_reports": 0.39873856883606734,
+  "require_a_box": {
+    "rule": "report only when GroundingDINO returns a box",
+    "metrics": {
+      "F1": [
+        0.6999022482893451,
+        0.6673113190001488,
+        0.7316583399623601
+      ],
+      "Fall F1": [
+        0.3950617283950617,
+        0.2984915846300413,
+        0.4914333599361533
+      ],
+      "Equipment F1": [
+        0.7572590011614402,
+        0.7238492667395019,
+        0.7883384989780838
+      ],
+      "Recall": [
+        0.7047244094488189,
+        0.6640155069582505,
+        0.7445993395477156
+      ],
+      "False alarms": [
+        20.6,
+        16.76640870306171,
+        24.603174603174605
+      ]
+    },
+    "minus_GROVE": {
+      "F1": {
+        "diff": [
+          -0.002185038238169068,
+          -0.01280371354244636,
+          0.0075595984562044334
+        ],
+        "p": 0.6978255436140964
+      },
+      "Fall F1": {
+        "diff": [
+          -0.04472884752116868,
+          -0.10645507026269999,
+          0.009587734221911153
+        ],
+        "p": 0.1184703824043989
+      },
+      "Equipment F1": {
+        "diff": [
+          -0.0028800486647475587,
+          -0.007410988048339967,
+          0.0
+        ],
+        "p": 0.27643089227693074
+      },
+      "Recall": {
+        "diff": [
+          -0.023622047244094557,
+          -0.03800057034220536,
+          -0.011741109650195692
+        ],
+        "p": 0.0004998750312421895
+      },
+      "False alarms": {
+        "diff": [
+          -2.1999999999999993,
+          -3.5985651001540826,
+          -1.0
+        ],
+        "p": 0.0004998750312421895
+      }
+    }
+  }
+}

@@ -72,6 +72,7 @@ if os.path.isdir(GROVE):
         return cache[rel]
     skipped = []
     for key, e in NUM.items():
+        if e.get('in_repo'): continue
         kp = e['key_path']; p = os.path.join(GROVE, *e['source'].split('/'))
         if not os.path.exists(p): skipped.append('%s (%s)' % (key, e['source'])); continue
         if kp and kp[0] == 'md_table':
@@ -104,6 +105,17 @@ if os.path.isdir(GROVE):
     print('source comparison: %d entries of numbers.json re-read from %s' % (n_src, GROVE))
 else:
     print('source comparison skipped: run folder %s not found on this computer (per-image checks above still ran)' % GROVE)
+
+# ---------------------------------------------------------------- 2b. sources in this repository
+# Entries marked in_repo (the "More checks" section) come from revision/results/ and are re-read on every run.
+REPO = os.path.dirname(SITE); n_repo = 0
+for key, e in NUM.items():
+    if not e.get('in_repo'): continue
+    src = json.load(open(os.path.join(REPO, *e['source'].split('/')), encoding='utf-8'))
+    check(key, jget(src, e['key_path']), e['value'])
+    if 'interval_key_path' in e: c = jget(src, e['interval_key_path']); check(key + ' interval', [c[-2], c[-1]], e['interval'])
+    n_repo += 1
+print('repository sources: %d entries of numbers.json re-read from revision/results/' % n_repo)
 
 # ---------------------------------------------------------------- 3. gallery files
 G = load('gallery.json')

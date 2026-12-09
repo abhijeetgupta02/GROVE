@@ -99,7 +99,7 @@ export default function HowItWorks({ base }: { base: string }) {
           )}
           {step === 2 && (
             <>
-              <p className="m-0 mb-2">A fixed formula (weights frozen before any test image was scored) turns the answers into one score:</p>
+              <p className="m-0 mb-2">A fixed formula (weights fixed before any test image was scored) turns the answers into one score:</p>
               {formula}
             </>
           )}

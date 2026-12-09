@@ -7,7 +7,7 @@ const models = Object.keys(NUMBERS)
 ---
 
 <p>
-  Every model, prompt, question set, formula weight, threshold rule and image list was frozen and hashed before the
+  Every model, prompt, question set, formula weight, threshold rule and image list was fixed and hashed before the
   images it was used on were scored: once before the calibration images and once more, with the refit thresholds,
   before the final images. The final images were scored once. All models ran locally under Ollama <Num k="setup.ollama_version" as="text" />
   on one workstation (<Num k="setup.gpu" as="text" />); single-pass and phrase calls used temperature zero and a fixed seed.
@@ -30,6 +30,6 @@ const models = Object.keys(NUMBERS)
   </table>
 </div>
 <ul>
-  <li>Frozen settings after calibration (<code>freeze_2.json</code>), SHA-256: <span class="font-mono text-sm break-all"><Num k="setup.freeze_2_sha256" as="text" /></span></li>
-  <li>Code, frozen settings, image lists, every saved model response, scores and reports: <a href="https://github.com/abhijeetgupta02/GROVE">github.com/abhijeetgupta02/GROVE</a>. Archived at Zenodo: <a href="https://doi.org/10.5281/zenodo.24724963">10.5281/zenodo.24724963</a>.</li>
+  <li>Fixed settings after calibration (<code>freeze_2.json</code>), SHA-256: <span class="font-mono text-sm break-all"><Num k="setup.freeze_2_sha256" as="text" /></span></li>
+  <li>Code, fixed settings, image lists, every saved model response, scores and reports: <a href="https://github.com/abhijeetgupta02/GROVE">github.com/abhijeetgupta02/GROVE</a>. Archived at Zenodo: <a href="https://doi.org/10.5281/zenodo.24724963">10.5281/zenodo.24724963</a>.</li>
 </ul>

@@ -1,0 +1,12 @@
+{
+  "job": "C1",
+  "model": "qwen3-vl:32b",
+  "mean_seconds": 8.644707287500205,
+  "n": 10,
+  "valid": 10,
+  "statuses": {
+    "valid": 10
+  },
+  "digest": "ff2e46876908853b8d0872595047c46d599d970056277e4864c8a1f0fd93fd3b",
+  "runtime": "0.40.18"
+}

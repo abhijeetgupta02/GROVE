@@ -1,0 +1,24 @@
+{
+  "job": "C1",
+  "model": "qwen3-vl:32b",
+  "calibration_thresholds": [
+    0.72,
+    0.1
+  ],
+  "calibration_hash": "796444a749c7e32dd265559314e5973a3dd27bb7dcccf03dff8a5204f356412d",
+  "prevalence_118_thresholds": [
+    0.92,
+    0.32
+  ],
+  "fixed_control_threshold": 0.5,
+  "development_thresholds": [
+    0.04,
+    0.02,
+    0.08
+  ],
+  "development_categories": [
+    "Fall_Hazard",
+    "Electrocution_Hazard",
+    "PPE_Violation"
+  ]
+}

@@ -6,21 +6,21 @@ import { Plot, facetTitles } from "./plot";
 type R = { set: string; label: string; key: string; color: string; reading: string; note?: string };
 const ROWS: R[] = [
   { set: "Final", label: "GROVE top box", key: "final.box.grove.0.5.f1", color: COLORS.grove, reading: "pixels" },
-  { set: "Final", label: "gemma4:31b", key: "final.box.gemma.0.5.f1", color: COLORS.gemma, reading: "as written (frozen pixel rule)" },
+  { set: "Final", label: "gemma4:31b", key: "final.box.gemma.0.5.f1", color: COLORS.gemma, reading: "as written (fixed pixel rule)" },
   { set: "Final", label: "gemma4:31b", key: "final.box.gemma_grid.0.5", color: COLORS.gemma, reading: "0–1000 grid", note: "sensitivity; not trusted (most boxes fit both readings)" },
-  { set: "Final", label: "qwen3.5:27b", key: "final.box.qwen_as_written.0.5.f1", color: COLORS.qwen, reading: "as written (frozen pixel rule)" },
+  { set: "Final", label: "qwen3.5:27b", key: "final.box.qwen_as_written.0.5.f1", color: COLORS.qwen, reading: "as written (fixed pixel rule)" },
   { set: "Final", label: "qwen3.5:27b", key: "final.box.qwen_grid.0.5.f1", color: COLORS.qwen, reading: "0–1000 grid" },
   { set: "Calibration", label: "GROVE top box", key: "cal.box.grove.0.5", color: COLORS.grove, reading: "pixels" },
-  { set: "Calibration", label: "gemma4:31b", key: "cal.box.gemma.as_written.0.5", color: COLORS.gemma, reading: "as written (frozen pixel rule)" },
-  { set: "Calibration", label: "qwen3.5:27b", key: "cal.box.qwen.as_written.0.5", color: COLORS.qwen, reading: "as written (frozen pixel rule)" },
+  { set: "Calibration", label: "gemma4:31b", key: "cal.box.gemma.as_written.0.5", color: COLORS.gemma, reading: "as written (fixed pixel rule)" },
+  { set: "Calibration", label: "qwen3.5:27b", key: "cal.box.qwen.as_written.0.5", color: COLORS.qwen, reading: "as written (fixed pixel rule)" },
   { set: "Calibration", label: "qwen3.5:27b", key: "cal.box.qwen.grid.0.5", color: COLORS.qwen, reading: "0–1000 grid", note: "sensitivity; not trusted" },
   { set: "Development", label: "GROVE top box", key: "dev.box.grove.0.5", color: COLORS.grove, reading: "pixels" },
-  { set: "Development", label: "gemma4:31b", key: "dev.box.gemma.as_written.0.5", color: COLORS.gemma, reading: "as written (frozen pixel rule)" },
+  { set: "Development", label: "gemma4:31b", key: "dev.box.gemma.as_written.0.5", color: COLORS.gemma, reading: "as written (fixed pixel rule)" },
   { set: "Development", label: "gemma4:31b", key: "dev.box.gemma.grid.0.5", color: COLORS.gemma, reading: "0–1000 grid", note: "sensitivity" },
-  { set: "Development", label: "qwen3.5:27b", key: "dev.box.qwen.as_written.0.5", color: COLORS.qwen, reading: "as written (frozen pixel rule)" },
+  { set: "Development", label: "qwen3.5:27b", key: "dev.box.qwen.as_written.0.5", color: COLORS.qwen, reading: "as written (fixed pixel rule)" },
   { set: "Development", label: "qwen3.5:27b", key: "dev.box.qwen.grid.0.5", color: COLORS.qwen, reading: "0–1000 grid", note: "sensitivity" },
 ];
-const SHORT_READ: Record<string, string> = { pixels: "top box", "as written (frozen pixel rule)": "as written", "0–1000 grid": "0–1000 grid" };
+const SHORT_READ: Record<string, string> = { pixels: "top box", "as written (fixed pixel rule)": "as written", "0–1000 grid": "0–1000 grid" };
 const PTS = ROWS.filter((r) => has(r.key)).map((r) => ({ ...r, v: entry(r.key).value as number, ph: entry(r.key).post_hoc, name: r.label === "GROVE top box" ? "GROVE top box" : `${r.label} · ${SHORT_READ[r.reading]}` }));
 
 export default function Grounding() {
@@ -52,7 +52,7 @@ export default function Grounding() {
       deps={[]}
       caption={
         <>
-          The frozen rule reads a single-pass box as pixel coordinates; lighter bars read the same boxes on a 0&ndash;1000 grid (sensitivity analysis). On the final set,
+          The fixed rule reads a single-pass box as pixel coordinates; lighter bars read the same boxes on a 0&ndash;1000 grid (sensitivity analysis). On the final set,
           qwen3.5:27b&rsquo;s boxes read on the grid reach about the same top-box F1 as GROVE (GROVE minus qwen3.5:27b {fixed(d.value as number, 3)} [{fixed(d.interval![0], 3)}, {fixed(d.interval![1], 3)}]<PostHoc />).
           This does not show better localization in general.
         </>
